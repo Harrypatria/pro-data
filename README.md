@@ -98,9 +98,9 @@ Captured CLI output on [`meter.csv`](tutorials/household-energy/data/meter.csv) 
 ## Install
 
 ```bash
-npx senior-data install              # all 6 hosts
-npx senior-data install --host claude --target .
-npx senior-data install --dry-run
+npx senior-data@0.2.0 install              # all 6 hosts
+npx senior-data@0.2.0 install --host claude --target .
+npx senior-data@0.2.0 install --dry-run
 ```
 
 `Rust 2024` · `Cargo` · `JSON Schema` · `Node ESM` · `Python 3` · `Apache-2.0`
