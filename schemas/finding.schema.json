@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Clarify Finding",
+  "title": "pro-data Finding",
   "type": "object",
   "required": [
     "finding_id",

@@ -1,10 +1,10 @@
 [workspace]
 resolver = "2"
 members = [
-  "crates/clarify-core",
-  "crates/clarify-validation",
-  "crates/clarify-provenance",
-  "crates/clarify-cli",
+  "crates/pro-data-core",
+  "crates/pro-data-validation",
+  "crates/pro-data-provenance",
+  "crates/pro-data-cli",
 ]
 
 [workspace.package]

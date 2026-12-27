@@ -1,9 +1,0 @@
-[package]
-name = "clarify-validation"
-version.workspace = true
-edition.workspace = true
-license.workspace = true
-
-[dependencies]
-serde.workspace = true
-clarify-core = { path = "../clarify-core" }

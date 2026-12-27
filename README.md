@@ -1,8 +1,8 @@
-# Clarify
+# pro-data
 
 **From raw data to defensible decisions.**
 
-Clarify is a Rust-first, learning-oriented data and research agent scaffold for beginner and intermediate users. It combines portable Agent Skills, bounded specialist agents, deterministic validation, evidence provenance, reproducibility, and lightweight HTML reporting.
+pro-data is a Rust-first, learning-oriented data and research agent scaffold for beginner and intermediate users. It combines portable Agent Skills, bounded specialist agents, deterministic validation, evidence provenance, reproducibility, and lightweight HTML reporting.
 
 > Status: development scaffold / reference implementation. It is not production-ready, and no statistical, security, privacy, or governance claim should be treated as independently certified until the relevant tests and reviews have been completed.
 
@@ -48,10 +48,10 @@ Requirements:
 
 ```bash
 cargo test --workspace
-cargo run -p clarify-cli -- --help
+cargo run -p pro-data-cli -- --help
 ```
 
-The initial CLI is intentionally small. It validates a Clarify project manifest and emits a machine-readable validation result. It does not yet ingest arbitrary files or execute statistical models.
+The initial CLI is intentionally small. It validates a pro-data project manifest and emits a machine-readable validation result. It does not yet ingest arbitrary files or execute statistical models.
 
 ## Development principles
 
@@ -76,7 +76,7 @@ python3 scripts/install_agent_skills.py --dry-run
 python3 scripts/install_agent_skills.py
 ```
 
-Review `integrations/senior-fde/README.md` for the phase mapping. Senior FDE governs product/software delivery; Clarify governs analytical work and evidence. The integration is an interoperability layer, not a bundled copy of the upstream Senior FDE project. Other model-backed agents can use the canonical Agent Skills folders, subject to each host's documented skill-loading and tool-permission model.
+Review `integrations/senior-fde/README.md` for the phase mapping. Senior FDE governs product/software delivery; pro-data governs analytical work and evidence. The integration is an interoperability layer, not a bundled copy of the upstream Senior FDE project. Other model-backed agents can use the canonical Agent Skills folders, subject to each host's documented skill-loading and tool-permission model.
 
 ## Rust quality checks
 
@@ -94,4 +94,4 @@ Install the stable Rust toolchain with the `rustfmt` and `clippy` components bef
 
 ### Entry skill
 
-`skills/using-clarify/SKILL.md` is the workflow router. It helps a host agent choose among the seven core analytical skills without becoming an eighth analytical skill.
+`skills/using-pro-data/SKILL.md` is the workflow router. It helps a host agent choose among the seven core analytical skills without becoming an eighth analytical skill.

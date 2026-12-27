@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mirror canonical Clarify Agent Skills into common agent harness directories."""
+"""Mirror canonical pro-data Agent Skills into common agent harness directories."""
 from __future__ import annotations
 import argparse
 import shutil

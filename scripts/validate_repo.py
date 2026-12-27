@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dependency-light static checks for the Clarify repository."""
+"""Dependency-light static checks for the pro-data repository."""
 from __future__ import annotations
 
 import json
@@ -69,15 +69,15 @@ check(True, f"Scanned {len(md_files)} Markdown files for broken relative links")
 
 # Ensure core workflow skills and expected Rust crates are present.
 required_skills = {"ingest", "profile", "explore", "test", "model", "explain", "verify"}
-found_skills = {p.parent.name.removeprefix("clarify-") for p in (ROOT / "skills").glob("clarify-*/SKILL.md")}
+found_skills = {p.parent.name.removeprefix("pro-data-") for p in (ROOT / "skills").glob("pro-data-*/SKILL.md")}
 check(required_skills <= found_skills, "All seven core skill definitions exist")
-required_crates = {"clarify-cli", "clarify-core", "clarify-validation", "clarify-provenance"}
+required_crates = {"pro-data-cli", "pro-data-core", "pro-data-validation", "pro-data-provenance"}
 found_crates = {p.name for p in (ROOT / "crates").iterdir() if p.is_dir()}
 check(required_crates <= found_crates, "All four Rust workspace crates exist")
 
 # Catch the specific CLI import/dependency contract that was previously missing.
-cli_manifest = (ROOT / "crates/clarify-cli/Cargo.toml").read_text(encoding="utf-8")
-cli_source = (ROOT / "crates/clarify-cli/src/main.rs").read_text(encoding="utf-8")
+cli_manifest = (ROOT / "crates/pro-data-cli/Cargo.toml").read_text(encoding="utf-8")
+cli_source = (ROOT / "crates/pro-data-cli/src/main.rs").read_text(encoding="utf-8")
 check("uuid.workspace = true" in cli_manifest and "use uuid::Uuid;" in cli_source,
       "CLI uuid import has a declared workspace dependency")
 

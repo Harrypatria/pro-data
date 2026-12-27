@@ -1,17 +1,17 @@
-# Clarify + Senior FDE interoperability
+# pro-data + Senior FDE interoperability
 
-This integration aligns Clarify's analytical workflow with the public Senior FDE methodology without copying or claiming ownership of its skills. Upstream reference: https://github.com/Harrypatria/senior-fde (MIT-licensed; review its current files and license before vendoring or modifying anything).
+This integration aligns pro-data's analytical workflow with the public Senior FDE methodology without copying or claiming ownership of its skills. Upstream reference: https://github.com/Harrypatria/senior-fde (MIT-licensed; review its current files and license before vendoring or modifying anything).
 
 ## Complementary responsibilities
 
 - **Senior FDE** governs delivery of a software solution: discovery, recon, BRD, SRD, UML, wave plan, spec gate, MVP, runtime verification, and handoff.
-- **Clarify** governs the analytical work inside that solution: question framing, data ingestion, profiling, exploration, method selection, analysis, explanation, evidence provenance, and validation.
+- **pro-data** governs the analytical work inside that solution: question framing, data ingestion, profiling, exploration, method selection, analysis, explanation, evidence provenance, and validation.
 
-Use Senior FDE to specify and govern the product/application. Use Clarify to make the data and research outputs defensible. Neither framework replaces the other's gate.
+Use Senior FDE to specify and govern the product/application. Use pro-data to make the data and research outputs defensible. Neither framework replaces the other's gate.
 
 ## Stage mapping
 
-| Senior FDE phase | Clarify contribution | Handoff artifact |
+| Senior FDE phase | pro-data contribution | Handoff artifact |
 |---|---|---|
 | Discover | `frame`, `context` | `docs/DISCOVERY.md` + analytical question and decision context |
 | Recon | `source`, `ingest`, `profile` | source inventory, schema/profile, data access constraints |
@@ -19,10 +19,10 @@ Use Senior FDE to specify and govern the product/application. Use Clarify to mak
 | SRD | `method`, `review` | data contracts, method requirements, validation controls |
 | UML | orchestration contracts | data-flow and evidence-provenance diagrams |
 | Plan | analysis plan | approved pipeline, acceptance criteria, assumptions |
-| Spec gate / MVP | deterministic Clarify CLI and skills | analysis implementation only after requirements and approval |
+| Spec gate / MVP | deterministic pro-data CLI and skills | analysis implementation only after requirements and approval |
 | Verify | `test`, `verify`, `benchmark`, `quality` | validation report, test evidence, provenance manifest |
 | Handoff | `explain`, `deliver`, `coach` | HTML report, limitations, reproducibility instructions |
-| Skill eval | Clarify skill trigger and workflow tests | regression evaluation report |
+| Skill eval | pro-data skill trigger and workflow tests | regression evaluation report |
 
 ## Shared invariants
 
@@ -35,4 +35,4 @@ Use Senior FDE to specify and govern the product/application. Use Clarify to mak
 
 ## Recommended cross-agent prompt
 
-"Use the Senior FDE workflow for product discovery, requirements, technical design, spec gating, implementation planning, and engineering handoff. Within the approved analytical scope, use Clarify's skills and agents for data ingestion, profiling, exploration, method selection, testing, modelling, explanation, and evidence-linked validation. Maintain separate software and analytical acceptance criteria. Do not claim either framework's checks have passed unless you ran them."
+"Use the Senior FDE workflow for product discovery, requirements, technical design, spec gating, implementation planning, and engineering handoff. Within the approved analytical scope, use pro-data's skills and agents for data ingestion, profiling, exploration, method selection, testing, modelling, explanation, and evidence-linked validation. Maintain separate software and analytical acceptance criteria. Do not claim either framework's checks have passed unless you ran them."

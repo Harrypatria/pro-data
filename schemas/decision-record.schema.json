@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Clarify Decision Record",
+  "title": "pro-data Decision Record",
   "type": "object",
   "required": [
     "decision_id",

@@ -1,7 +1,7 @@
 # Architecture overview
 
 ## Separation of responsibilities
-- LLM agents: clarify intent, plan, explain, compare, and coordinate.
+- LLM agents: pro-data intent, plan, explain, compare, and coordinate.
 - Rust services: parse, transform, calculate, validate, hash, and persist.
 - UI: show plan, evidence, warnings, learning, and outputs.
 - Connectors: expose scoped, permissioned access to external sources.

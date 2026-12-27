@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Clarify Pipeline",
+  "title": "pro-data Pipeline",
   "type": "object",
   "required": [
     "pipeline_id",

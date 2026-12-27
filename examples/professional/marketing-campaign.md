@@ -4,7 +4,7 @@
 "Did Campaign B perform better than Campaign A?"
 
 ## Frame
-Clarify asks what "better" means: conversion rate, revenue per eligible visitor, acquisition cost, or another outcome. It confirms the denominator, time window, eligibility, and whether allocation was randomised.
+pro-data asks what "better" means: conversion rate, revenue per eligible visitor, acquisition cost, or another outcome. It confirms the denominator, time window, eligibility, and whether allocation was randomised.
 
 ## Data
 Synthetic CSV fields: campaign_id, eligible_visitors, conversions, spend, revenue, date.

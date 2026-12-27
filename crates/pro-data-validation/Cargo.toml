@@ -1,0 +1,9 @@
+[package]
+name = "pro-data-validation"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+pro-data-core = { path = "../pro-data-core" }

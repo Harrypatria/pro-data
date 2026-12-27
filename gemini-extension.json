@@ -1,7 +1,7 @@
 {
-  "name": "clarify",
+  "name": "pro-data",
   "version": "0.1.0",
-  "description": "Clarify data and research workflow for Gemini CLI.",
+  "description": "pro-data data and research workflow for Gemini CLI.",
   "contextFileName": "GEMINI.md",
   "license": "Apache-2.0"
 }

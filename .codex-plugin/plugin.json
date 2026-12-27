@@ -1,5 +1,5 @@
 {
-  "name": "clarify",
+  "name": "pro-data",
   "version": "0.1.0",
   "description": "Portable analytical workflow skills with deterministic validation and evidence provenance.",
   "skills": "./skills",

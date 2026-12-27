@@ -153,44 +153,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e0921b3876b3a1df8a1c9f912e7f94342458022c2e84288015893d83c4d62a79"
 
 [[package]]
-name = "clarify-cli"
-version = "0.1.0"
-dependencies = [
- "clap",
- "clarify-core",
- "clarify-validation",
- "serde_json",
- "uuid",
-]
-
-[[package]]
-name = "clarify-core"
-version = "0.1.0"
-dependencies = [
- "chrono",
- "clarify-provenance",
- "csv",
- "serde",
- "serde_json",
- "uuid",
-]
-
-[[package]]
-name = "clarify-provenance"
-version = "0.1.0"
-dependencies = [
- "sha2",
-]
-
-[[package]]
-name = "clarify-validation"
-version = "0.1.0"
-dependencies = [
- "clarify-core",
- "serde",
-]
-
-[[package]]
 name = "colorchoice"
 version = "1.0.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -395,6 +357,44 @@ name = "pin-project-lite"
 version = "0.2.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f120c8d5021b34abd2f2ffd7ee96687cbcd6c54a3e68d86b6169f4a5cd480ffe"
+
+[[package]]
+name = "pro-data-cli"
+version = "0.1.0"
+dependencies = [
+ "clap",
+ "pro-data-core",
+ "pro-data-validation",
+ "serde_json",
+ "uuid",
+]
+
+[[package]]
+name = "pro-data-core"
+version = "0.1.0"
+dependencies = [
+ "chrono",
+ "csv",
+ "pro-data-provenance",
+ "serde",
+ "serde_json",
+ "uuid",
+]
+
+[[package]]
+name = "pro-data-provenance"
+version = "0.1.0"
+dependencies = [
+ "sha2",
+]
+
+[[package]]
+name = "pro-data-validation"
+version = "0.1.0"
+dependencies = [
+ "pro-data-core",
+ "serde",
+]
 
 [[package]]
 name = "proc-macro2"

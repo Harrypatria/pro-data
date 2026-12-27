@@ -1,6 +1,6 @@
 # CRISP-DM pipeline
 
-Clarify uses CRISP-DM as an iterative lifecycle, not a rigid waterfall.
+pro-data uses CRISP-DM as an iterative lifecycle, not a rigid waterfall.
 
 | Stage | Main capabilities | Exit evidence |
 |---|---|---|
