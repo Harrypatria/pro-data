@@ -1,4 +1,4 @@
-# pro-data-explain — without vs. with
+# senior-data-explain — without vs. with
 
 **Task:** Write the one-paragraph finding for a non-technical reader.
 
@@ -8,7 +8,7 @@
 
 A reasonable-sounding sentence that does not survive the data. There are only ten rows, one is blank, one is duplicated, one is a sentinel, no cleaning was done, and the recommendation does not follow from the (missing) analysis.
 
-## With `pro-data-explain`
+## With `senior-data-explain`
 
 Explanation is built from, and cannot exceed, what the plan + checks produced.
 

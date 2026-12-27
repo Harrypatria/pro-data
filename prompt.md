@@ -1,20 +1,20 @@
-# Claude Code / VS Code: finalise pro-data skills, agents, plugins, and Rust implementation
+# Claude Code / VS Code: finalise senior-data skills, agents, plugins, and Rust implementation
 
 > **How to use:** Open this repository in VS Code with Claude Code enabled. Paste this entire prompt. Allow repository inspection and local test execution. Do not approve destructive actions, external data uploads, or network access without reviewing the exact action first.
 
 ## Mission
 
-Act as the senior Rust engineer, agent-skill architect, data-platform engineer, applied statistician, security reviewer, and developer-experience lead. Finish pro-data as a coherent, installable, testable Agent Skills and specialist-agent toolkit. The repository is the source of truth. Inspect every relevant file before editing. Do not merely write a plan: implement, execute tests, repair failures, document evidence, and package the final repository.
+Act as the senior Rust engineer, agent-skill architect, data-platform engineer, applied statistician, security reviewer, and developer-experience lead. Finish senior-data as a coherent, installable, testable Agent Skills and specialist-agent toolkit. The repository is the source of truth. Inspect every relevant file before editing. Do not merely write a plan: implement, execute tests, repair failures, document evidence, and package the final repository.
 
-pro-data is a Rust-first analytical workflow for professional and academic research. It should help users move from a question and source data to defensible, reproducible, evidence-linked findings. It must be approachable to beginner/intermediate users without weakening scientific or engineering controls.
+senior-data is a Rust-first analytical workflow for professional and academic research. It should help users move from a question and source data to defensible, reproducible, evidence-linked findings. It must be approachable to beginner/intermediate users without weakening scientific or engineering controls.
 
 ## Important repository context
 
-- Seven core skills: `pro-data-ingest`, `pro-data-profile`, `pro-data-explore`, `pro-data-test`, `pro-data-model`, `pro-data-explain`, `pro-data-verify`.
+- Seven core skills: `senior-data-ingest`, `senior-data-profile`, `senior-data-explore`, `senior-data-test`, `senior-data-model`, `senior-data-explain`, `senior-data-verify`.
 - Journey agents: frame, context, guide, repair, method, review, decide, source, coach, deliver.
 - Evaluation agents: benchmark, quality, feedback.
 - Orchestration agents: router, planner, context, execution.
-- Rust workspace crates: pro-data-core, pro-data-validation, pro-data-provenance, pro-data-cli.
+- Rust workspace crates: senior-data-core, senior-data-validation, senior-data-provenance, senior-data-cli.
 - Supported data-source direction: CSV, XLS/XLSX, dbt, SQL, PostgreSQL.
 - Existing harness integration: Claude Code, Codex, Cursor, Gemini CLI, OpenCode, GitHub Copilot, and generic Agent Skills hosts.
 - Senior FDE interoperability notes: `integrations/senior-fde/`.
@@ -29,7 +29,7 @@ Do not rename the seven core skills without a documented migration plan. Use pla
 3. Verify that each skill has valid Agent Skills frontmatter and clear trigger conditions, non-goals, workflow, safety rules, inputs, outputs, and handoff requirements.
 4. Verify every journey/evaluation/orchestration agent has a distinct responsibility, explicit inputs/outputs, bounded authority, escalation path, and handoff contract.
 5. Build a capability matrix that distinguishes implemented, partially implemented, planned, and unsupported capabilities. Do not present planned connectors or agent integrations as working features.
-6. Compare the pro-data ↔ Senior FDE mapping against the upstream repository: https://github.com/Harrypatria/senior-fde . Treat upstream content as third-party material. Preserve its attribution and MIT license if any code or text is copied; prefer original interoperability instructions and mapping over copying skills.
+6. Compare the senior-data ↔ Senior FDE mapping against the upstream repository: https://github.com/Harrypatria/senior-fde . Treat upstream content as third-party material. Preserve its attribution and MIT license if any code or text is copied; prefer original interoperability instructions and mapping over copying skills.
 
 ## Phase 2 — Finalise the skill system
 
@@ -50,15 +50,15 @@ For each specialist agent:
 - Ensure the context manager avoids retaining unnecessary sensitive data.
 - Ensure the execution manager runs deterministic operations and captures logs without raw sensitive rows or secrets.
 
-Add a `using-pro-data` entry/router skill if this improves discoverability. Keep the seven analytical skills as the core skill family; explain that the router is an entry point rather than an eighth analytical capability.
+Add a `using-senior-data` entry/router skill if this improves discoverability. Keep the seven analytical skills as the core skill family; explain that the router is an entry point rather than an eighth analytical capability.
 
 ## Phase 3 — Senior FDE interoperability
 
 Maintain a clean boundary:
 - Senior FDE governs product/software delivery: discovery, recon, BRD, SRD, UML, wave plan, spec gate, MVP, runtime verification, and handoff.
-- pro-data governs analytical delivery inside the approved scope: question framing, ingestion, profiling, exploration, method selection, analysis, explanation, evidence provenance, and statistical/data validation.
+- senior-data governs analytical delivery inside the approved scope: question framing, ingestion, profiling, exploration, method selection, analysis, explanation, evidence provenance, and statistical/data validation.
 
-Implement a clear stage mapping, shared acceptance criteria, and handoff artifacts. Keep software verification separate from analytical validation and domain acceptance. Do not claim that installing pro-data installs Senior FDE. Provide instructions to install the upstream project separately if a user chooses to use it.
+Implement a clear stage mapping, shared acceptance criteria, and handoff artifacts. Keep software verification separate from analytical validation and domain acceptance. Do not claim that installing senior-data installs Senior FDE. Provide instructions to install the upstream project separately if a user chooses to use it.
 
 ## Phase 4 — Cross-agent compatibility and plugins
 
@@ -116,7 +116,7 @@ cargo test --workspace --all-targets
 cargo test --workspace --doc
 cargo build --workspace --all-targets
 python3 scripts/validate_repo.py
-python3 scripts/install_agent_skills.py --dry-run --target /tmp/pro-data-agent-install-test
+python3 scripts/install_agent_skills.py --dry-run --target /tmp/senior-data-agent-install-test
 ```
 
 Add Rust unit, integration, and regression tests for:
@@ -164,4 +164,4 @@ Update `VALIDATION_REPORT.md`, architecture docs, user journey, governance, repr
 
 ## Definition of done
 
-pro-data is finalised only when the skills and agents have distinct contracts, adapters are validated for the hosts they claim to support, the vertical slice works end to end, the Rust workspace passes formatting/Clippy/tests/build in a provisioned environment, repository and installer tests pass, documentation matches actual behavior, and the release ZIP is verified. If any item cannot be completed, state the precise gap and do not call the project production-ready.
+senior-data is finalised only when the skills and agents have distinct contracts, adapters are validated for the hosts they claim to support, the vertical slice works end to end, the Rust workspace passes formatting/Clippy/tests/build in a provisioned environment, repository and installer tests pass, documentation matches actual behavior, and the release ZIP is verified. If any item cannot be completed, state the precise gap and do not call the project production-ready.

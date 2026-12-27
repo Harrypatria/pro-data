@@ -1,10 +1,10 @@
 [workspace]
 resolver = "2"
 members = [
-  "crates/pro-data-core",
-  "crates/pro-data-validation",
-  "crates/pro-data-provenance",
-  "crates/pro-data-cli",
+  "crates/senior-data-core",
+  "crates/senior-data-validation",
+  "crates/senior-data-provenance",
+  "crates/senior-data-cli",
 ]
 
 [workspace.package]

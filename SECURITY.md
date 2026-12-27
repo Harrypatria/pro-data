@@ -25,7 +25,7 @@ Three components carry the most risk and get the most scrutiny:
    into host directories on a contributor's machine. A compromised installer
    could write outside the project directory or exfiltrate files. Path
    normalisation and symlink handling must be reviewed on every change.
-3. **The Rust CSV ingest path** (`crates/pro-data-core::ingest`) parses
+3. **The Rust CSV ingest path** (`crates/senior-data-core::ingest`) parses
    untrusted files. Changes to path handling, size limits, or encoding checks
    require an additional reviewer and must preserve: existence/is-file checks,
    the default 50 MiB size cap, explicit encoding, and inconsistent-column

@@ -1,6 +1,6 @@
-# Contributing to pro-data
+# Contributing to senior-data
 
-Thanks for your interest in improving the pro-data agent skills and Rust
+Thanks for your interest in improving the senior-data agent skills and Rust
 workspace. This project is evidence-led: contributions should strengthen
 clarity, provenance, and verifiability.
 
@@ -25,7 +25,7 @@ cargo fmt --all --check
 cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace --all-targets
 python scripts/validate_repo.py
-python scripts/install_agent_skills.py --dry-run --target /tmp/pro-data-install-test
+python scripts/install_agent_skills.py --dry-run --target /tmp/senior-data-install-test
 ```
 
 All five must pass. A CI change that relaxes any of these must be justified in

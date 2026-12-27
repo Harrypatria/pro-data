@@ -359,44 +359,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f120c8d5021b34abd2f2ffd7ee96687cbcd6c54a3e68d86b6169f4a5cd480ffe"
 
 [[package]]
-name = "pro-data-cli"
-version = "0.1.0"
-dependencies = [
- "clap",
- "pro-data-core",
- "pro-data-validation",
- "serde_json",
- "uuid",
-]
-
-[[package]]
-name = "pro-data-core"
-version = "0.1.0"
-dependencies = [
- "chrono",
- "csv",
- "pro-data-provenance",
- "serde",
- "serde_json",
- "uuid",
-]
-
-[[package]]
-name = "pro-data-provenance"
-version = "0.1.0"
-dependencies = [
- "sha2",
-]
-
-[[package]]
-name = "pro-data-validation"
-version = "0.1.0"
-dependencies = [
- "pro-data-core",
- "serde",
-]
-
-[[package]]
 name = "proc-macro2"
 version = "1.0.112"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -431,6 +393,44 @@ name = "ryu"
 version = "1.0.23"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9774ba4a74de5f7b1c1451ed6cd5285a32eddb5cccb8cc655a4e50009e06477f"
+
+[[package]]
+name = "senior-data-cli"
+version = "0.1.0"
+dependencies = [
+ "clap",
+ "senior-data-core",
+ "senior-data-validation",
+ "serde_json",
+ "uuid",
+]
+
+[[package]]
+name = "senior-data-core"
+version = "0.1.0"
+dependencies = [
+ "chrono",
+ "csv",
+ "senior-data-provenance",
+ "serde",
+ "serde_json",
+ "uuid",
+]
+
+[[package]]
+name = "senior-data-provenance"
+version = "0.1.0"
+dependencies = [
+ "sha2",
+]
+
+[[package]]
+name = "senior-data-validation"
+version = "0.1.0"
+dependencies = [
+ "senior-data-core",
+ "serde",
+]
 
 [[package]]
 name = "serde"

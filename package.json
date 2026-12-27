@@ -1,7 +1,7 @@
 {
   "name": "senior-data",
   "version": "0.1.0",
-  "description": "pro-data: evidence-led analytical Agent Skills (ingest, profile, explore, test, model, explain, verify) with a deterministic Rust-backed CSV workflow. Installer copies the skills into any Claude Code / Codex / Cursor / Gemini / OpenCode / Copilot host.",
+  "description": "senior-data: evidence-led analytical Agent Skills (ingest, profile, explore, test, model, explain, verify) with a deterministic Rust-backed CSV workflow. Installer copies the skills into any Claude Code / Codex / Cursor / Gemini / OpenCode / Copilot host.",
   "keywords": [
     "agent-skills",
     "claude-code",
@@ -15,13 +15,13 @@
     "rust",
     "evidence-led"
   ],
-  "homepage": "https://github.com/Harrypatria/pro-data",
+  "homepage": "https://github.com/Harrypatria/senior-data",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Harrypatria/pro-data.git"
+    "url": "git+https://github.com/Harrypatria/senior-data.git"
   },
   "bugs": {
-    "url": "https://github.com/Harrypatria/pro-data/issues"
+    "url": "https://github.com/Harrypatria/senior-data/issues"
   },
   "author": "Harry Patria <hpatria85@gmail.com> (https://github.com/Harrypatria)",
   "contributors": [
@@ -31,7 +31,7 @@
   "license": "Apache-2.0",
   "type": "module",
   "bin": {
-    "pro-data": "cli/index.mjs"
+    "senior-data": "cli/index.mjs"
   },
   "scripts": {
     "install-skills": "node cli/index.mjs install"
@@ -40,7 +40,7 @@
     "cli/",
     "skills/",
     "schemas/",
-    "pro-data-manifest.json",
+    "senior-data-manifest.json",
     "README.md",
     "LICENSE",
     "CODE_OF_CONDUCT.md",

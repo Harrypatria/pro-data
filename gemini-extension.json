@@ -1,7 +1,7 @@
 {
-  "name": "pro-data",
+  "name": "senior-data",
   "version": "0.1.0",
-  "description": "pro-data data and research workflow for Gemini CLI.",
+  "description": "senior-data data and research workflow for Gemini CLI.",
   "contextFileName": "GEMINI.md",
   "license": "Apache-2.0"
 }

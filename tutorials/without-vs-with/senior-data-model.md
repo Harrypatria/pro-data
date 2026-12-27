@@ -1,4 +1,4 @@
-# pro-data-model — without vs. with
+# senior-data-model — without vs. with
 
 **Task:** Pick a method to answer "Does tariff explain variation in January kWh?"
 
@@ -11,7 +11,7 @@ I ran a linear regression. Coefficient 48.2 (p=0.03). Economy7 uses more.
 
 Issues: no stated assumptions, no mention that one value is a 9999.9 sentinel, no CI, no fallback if normality fails, no acknowledgement that n=9. A reader cannot tell whether to trust it.
 
-## With `pro-data-model`
+## With `senior-data-model`
 
 Produces an `AnalysisPlan` with explicit `method_rationale`, `assumptions_to_confirm`, `success_criteria`, and `limitations`. The plan is `approval_required: true` and `status: "proposed"` — nothing runs until the user accepts it.
 

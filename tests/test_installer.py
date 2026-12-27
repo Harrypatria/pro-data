@@ -31,20 +31,20 @@ class InstallerTests(unittest.TestCase):
             target = Path(tmp)
             first = self.run_installer(target, "--hosts", "claude", "codex")
             self.assertEqual(first.returncode, 0, first.stderr)
-            skill = target / ".claude" / "skills" / "pro-data-ingest" / "SKILL.md"
+            skill = target / ".claude" / "skills" / "senior-data-ingest" / "SKILL.md"
             self.assertTrue(skill.is_file())
             content = skill.read_text(encoding="utf-8")
             second = self.run_installer(target, "--hosts", "claude")
             self.assertEqual(second.returncode, 0, second.stderr)
             self.assertEqual(skill.read_text(encoding="utf-8"), content)
-            self.assertTrue((target / ".agents" / "skills" / "pro-data-ingest" / "SKILL.md").is_file())
+            self.assertTrue((target / ".agents" / "skills" / "senior-data-ingest" / "SKILL.md").is_file())
 
     def test_selective_host_install(self):
         with tempfile.TemporaryDirectory() as tmp:
             target = Path(tmp)
             result = self.run_installer(target, "--hosts", "gemini")
             self.assertEqual(result.returncode, 0, result.stderr)
-            self.assertTrue((target / ".gemini" / "skills" / "pro-data-verify" / "SKILL.md").is_file())
+            self.assertTrue((target / ".gemini" / "skills" / "senior-data-verify" / "SKILL.md").is_file())
             self.assertFalse((target / ".claude").exists())
 
 

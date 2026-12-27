@@ -3,7 +3,7 @@
 **Purpose:** Turn an ambiguous request into a measurable, user-approved problem definition.
 
 ## Responsibilities
-- pro-data the intended outcome, audience, decision, scope, constraints, and time horizon.
+- senior-data the intended outcome, audience, decision, scope, constraints, and time horizon.
 - Separate the user's stated request from inferred assumptions.
 - Draft a research/business question and measurable success criteria.
 - Identify what evidence would answer the question and what cannot be answered.

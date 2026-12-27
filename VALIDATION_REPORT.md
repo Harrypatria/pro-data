@@ -1,4 +1,4 @@
-# pro-data validation report
+# senior-data validation report
 
 **Validation date:** 2026-12-27  
 **Repository state:** development scaffold with cross-agent adapters and implementation handoff prompt  
@@ -27,7 +27,7 @@ These are not passing checks. The Rust code, including Rust integration tests, r
 | `python3 scripts/validate_repo.py` | Passed | 7 checks, 0 failures; JSON parsing, schema references, Markdown links, skill inventory, Rust crate inventory, dependency declaration, conflict-marker scan |
 | `python3 -m unittest discover -s tests -v` | Passed | 3 installer tests passed |
 | `python3 scripts/install_agent_skills.py --dry-run` | Passed | Enumerated 8 canonical skills across 6 host targets without writing files |
-| Installer smoke install to `/tmp/pro-data-agent-install-smoke` | Passed | Skill mirrors created by installer; isolated outside repository |
+| Installer smoke install to `/tmp/senior-data-agent-install-smoke` | Passed | Skill mirrors created by installer; isolated outside repository |
 | Plugin manifest JSON parsing | Passed | Claude, Codex, Cursor, and Gemini manifests parsed |
 | Plugin skill path resolution | Passed | All three plugin skill paths resolve to repository `skills/` directory |
 
@@ -43,13 +43,13 @@ These are not passing checks. The Rust code, including Rust integration tests, r
 - `integrations/senior-fde/COMPATIBILITY.md`
 - `scripts/install_agent_skills.py`
 - `tests/test_installer.py`
-- `skills/using-pro-data/SKILL.md`
+- `skills/using-senior-data/SKILL.md`
 
 The adapters provide repository instructions, portable skill files, and manifest entry points. They do not automatically provide model API credentials, MCP tools, database access, or identical runtime behavior across agent products. Verify each host's current plugin/skill conventions before installation.
 
 ## Senior FDE boundary
 
-The integration maps Senior FDE's software-delivery lifecycle (discovery through handoff) to pro-data's analytical lifecycle. pro-data does not bundle, install, or claim ownership of the upstream Senior FDE skills. Use the upstream project and license directly when adopting it: https://github.com/Harrypatria/senior-fde .
+The integration maps Senior FDE's software-delivery lifecycle (discovery through handoff) to senior-data's analytical lifecycle. senior-data does not bundle, install, or claim ownership of the upstream Senior FDE skills. Use the upstream project and license directly when adopting it: https://github.com/Harrypatria/senior-fde .
 
 ## Remaining work
 

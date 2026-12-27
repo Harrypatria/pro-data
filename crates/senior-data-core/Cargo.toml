@@ -1,0 +1,15 @@
+[package]
+name = "senior-data-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+chrono.workspace = true
+uuid.workspace = true
+csv.workspace = true
+senior-data-provenance = { path = "../senior-data-provenance" }
+
+[dev-dependencies]
+serde_json.workspace = true

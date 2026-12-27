@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// pro-data agent-skills installer.
+// senior-data agent-skills installer.
 // Copies skills/ into one of several host-adapter directories so an AI
 // coding agent (Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Copilot)
 // can discover them. Does not install the Rust CLI.
@@ -21,10 +21,10 @@ const HOSTS = {
 };
 
 function usage() {
-  console.log(`pro-data installer
+  console.log(`senior-data installer
 
 Usage:
-  npx pro-data install [--target <dir>] [--host <name>] [--dry-run]
+  npx senior-data install [--target <dir>] [--host <name>] [--dry-run]
 
 Options:
   --target <dir>   Where to install (default: current directory)
@@ -32,8 +32,8 @@ Options:
   --dry-run        Print actions without copying
 
 Example:
-  npx pro-data install --target . --host claude
-  npx pro-data install --dry-run`);
+  npx senior-data install --target . --host claude
+  npx senior-data install --dry-run`);
 }
 
 function parseArgs(argv) {

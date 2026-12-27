@@ -1,6 +1,6 @@
 # CRISP-DM pipeline
 
-pro-data uses CRISP-DM as an iterative lifecycle, not a rigid waterfall.
+senior-data uses CRISP-DM as an iterative lifecycle, not a rigid waterfall.
 
 | Stage | Main capabilities | Exit evidence |
 |---|---|---|

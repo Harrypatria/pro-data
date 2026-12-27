@@ -16,4 +16,4 @@ Not every role requires a separate LLM process. Prefer deterministic functions f
 
 ## Entry point
 
-`skills/using-pro-data/SKILL.md` is the routing skill. It is not an additional core analytical capability; it selects the relevant core skills and journey agents.
+`skills/using-senior-data/SKILL.md` is the routing skill. It is not an additional core analytical capability; it selects the relevant core skills and journey agents.

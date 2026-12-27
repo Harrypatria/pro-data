@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://pro-data.example/schemas/analysis-plan.schema.json",
-  "title": "pro-data Analysis Plan",
+  "$id": "https://senior-data.example/schemas/analysis-plan.schema.json",
+  "title": "senior-data Analysis Plan",
   "type": "object",
   "additionalProperties": false,
   "required": [

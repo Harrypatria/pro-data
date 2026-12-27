@@ -1,4 +1,4 @@
-# pro-data-profile — without vs. with
+# senior-data-profile — without vs. with
 
 **Task:** Describe the shape and quality of `meter.csv`.
 
@@ -11,9 +11,9 @@ Looks good — 10 readings, two tariff types, numbers and dates.
 
 Missing: the one blank `reading_kwh`, the duplicate `M-001` row, the 9999.9 that will skew every average, whether `meter_id` is actually a key.
 
-## With `pro-data-profile`
+## With `senior-data-profile`
 
-Actual output of `pro-data profile --path .../meter.csv` (see `outputs/02-profile.json`):
+Actual output of `senior-data profile --path .../meter.csv` (see `outputs/02-profile.json`):
 
 - `"rows": 10`, `"columns": 4`
 - `"duplicate_rows": 1` — the M-001 repeat is counted, not ignored

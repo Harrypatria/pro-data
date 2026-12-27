@@ -1,6 +1,6 @@
 ---
 name: senior-data-insights-ui
-description: Render verified findings from pro-data outputs as a static, responsive shadcn-style UI. Runs after senior-data-explain emits an artifact citing evidence IDs. Does not fetch, transform, or reinterpret data.
+description: Render verified findings from senior-data outputs as a static, responsive shadcn-style UI. Runs after senior-data-explain emits an artifact citing evidence IDs. Does not fetch, transform, or reinterpret data.
 version: 0.1.0
 ---
 

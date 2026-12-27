@@ -1,4 +1,4 @@
-# pro-data-ingest — without vs. with
+# senior-data-ingest — without vs. with
 
 **Task:** Load `tutorials/household-energy/data/meter.csv` and record where the data came from.
 
@@ -11,9 +11,9 @@ I've loaded meter.csv. It has 10 rows about household meter readings.
 
 Missing: path, encoding, size guard, content hash. Nobody can later prove this analysis was run on *that* file.
 
-## With `pro-data-ingest`
+## With `senior-data-ingest`
 
-Actual output of `pro-data ingest --path tutorials/household-energy/data/meter.csv` (see `tutorials/household-energy/outputs/01-ingest.json`):
+Actual output of `senior-data ingest --path tutorials/household-energy/data/meter.csv` (see `tutorials/household-energy/outputs/01-ingest.json`):
 
 ```json
 {

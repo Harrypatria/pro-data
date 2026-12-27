@@ -1,6 +1,6 @@
 # Agent and model compatibility
 
-pro-data uses the portable `SKILL.md` convention and small Markdown harness instructions. This improves portability across model-backed coding agents, but it does not guarantee identical skill loading, tool permissions, context limits, or execution semantics in every product.
+senior-data uses the portable `SKILL.md` convention and small Markdown harness instructions. This improves portability across model-backed coding agents, but it does not guarantee identical skill loading, tool permissions, context limits, or execution semantics in every product.
 
 | Harness | Integration included | Notes |
 |---|---|---|
