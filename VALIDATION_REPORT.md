@@ -62,3 +62,21 @@ The integration maps Senior FDE's software-delivery lifecycle (discovery through
 ## Release note
 
 The ZIP should be treated as a development handoff snapshot, not a production release. A passing Python/static check does not imply Rust compilation, statistical correctness, security certification, or complete connector support.
+
+## 0.2.0 install verification — 2026-12-27
+
+Post-rename runtime verification for `senior-data@0.2.0` (commit `6ad91c5`).
+
+| Check | Command | Result |
+|---|---|---|
+| Rust workspace build | `cargo check --workspace` | **pass** — all four renamed crates compile |
+| Rust tests | `cargo test --workspace` | **pass** — 5/5 unit tests, 0 failures |
+| Installer tests | `python tests/test_installer.py` | **pass** — 3/3 |
+| Repo validator | `python scripts/validate_repo.py` | **pass** — 7/7 checks |
+| npm publish | `npm publish` → `npm view senior-data version` | **pass** — `0.2.0` live since 2026-12-27 20:13 UTC |
+| npx install | `npx senior-data@0.2.0 install` | **pass** — `Installed 54 skill directory copies across 6 host(s)` (9 skills × 6 hosts) |
+| Old scoped package | `npm view @harrypatria/pro-data` | **unpublished** at 2026-12-27 20:19 UTC |
+
+**Skills registered (9):** `senior-data-ingest`, `senior-data-profile`, `senior-data-explore`, `senior-data-test`, `senior-data-model`, `senior-data-explain`, `senior-data-verify`, `senior-data-insights-ui`, `using-senior-data`.
+
+**README badges (HTTP 200, live content):** CI `passing` · npm `v0.2.0` · stars `2` · last commit `today` · license `Apache-2.0`. The earlier `repo not found` shown on the stars badge was a shields.io cache from the GitHub repo-rename redirect; fresh fetches now return the real count.
