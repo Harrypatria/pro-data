@@ -6,11 +6,10 @@
 
 <p align="center">
   <a href="https://github.com/Harrypatria/senior-data/actions"><img src="https://img.shields.io/github/actions/workflow/status/Harrypatria/senior-data/ci.yml?branch=main&style=flat-square&label=CI&color=1D4ED8" alt="CI" /></a>
-  <a href="https://www.npmjs.com/package/senior-data"><img src="https://img.shields.io/npm/dm/senior-data?style=flat-square&label=npm%20downloads&color=1D4ED8" alt="npm downloads" /></a>
-  <a href="https://github.com/Harrypatria/senior-data/stargazers"><img src="https://img.shields.io/github/stars/Harrypatria/senior-data?style=flat-square&label=stars&color=1D4ED8" alt="GitHub stars" /></a>
-  <a href="https://github.com/Harrypatria/senior-data/network/members"><img src="https://img.shields.io/github/forks/Harrypatria/senior-data?style=flat-square&label=forks&color=27272A" alt="GitHub forks" /></a>
-  <a href="https://www.npmjs.com/package/senior-data"><img src="https://img.shields.io/npm/v/senior-data?style=flat-square&label=npm&color=27272A" alt="npm version" /></a>
+  <a href="https://www.npmjs.com/package/senior-data"><img src="https://img.shields.io/npm/v/senior-data?style=flat-square&label=npm&color=1D4ED8" alt="npm version" /></a>
+  <a href="https://github.com/Harrypatria/senior-data/stargazers"><img src="https://img.shields.io/github/stars/Harrypatria/senior-data?style=flat-square&label=stars&color=27272A" alt="GitHub stars" /></a>
   <a href="https://github.com/Harrypatria/senior-data/commits/main"><img src="https://img.shields.io/github/last-commit/Harrypatria/senior-data?style=flat-square&label=last%20commit&color=27272A" alt="Last commit" /></a>
+  <a href="https://github.com/Harrypatria/senior-data/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-27272A?style=flat-square" alt="License" /></a>
 </p>
 
 <p align="center">
