@@ -1,0 +1,16 @@
+{
+  "concept_id": "statistics.conversion_rate",
+  "title": "Conversion rate",
+  "level": "beginner",
+  "plain_language": "The share of eligible opportunities that resulted in the action being measured.",
+  "formula": "conversions / eligible_opportunities",
+  "example": {
+    "conversions": 24,
+    "eligible_opportunities": 400,
+    "rate": 0.06
+  },
+  "cautions": [
+    "Define the denominator consistently.",
+    "Do not compare groups with different eligibility rules without explaining the difference."
+  ]
+}

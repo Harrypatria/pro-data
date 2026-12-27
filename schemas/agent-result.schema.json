@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Clarify Agent Result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "agent",
+    "task_id",
+    "project_id",
+    "status",
+    "summary",
+    "evidence_refs",
+    "assumptions",
+    "warnings",
+    "checks_run",
+    "checks_not_run"
+  ],
+  "properties": {
+    "agent": {
+      "type": "string"
+    },
+    "task_id": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "completed",
+        "needs_review",
+        "blocked",
+        "failed",
+        "cancelled",
+        "awaiting_approval"
+      ]
+    },
+    "summary": {
+      "type": "string"
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "checks_run": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "checks_not_run": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "actions_proposed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "approval_required": {
+      "type": "boolean"
+    }
+  }
+}

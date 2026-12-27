@@ -1,0 +1,8 @@
+{
+  "exercise_id": "exercise.conversion_rate.001",
+  "concept_id": "statistics.conversion_rate",
+  "prompt": "A campaign had 30 conversions from 500 eligible visitors. What was its conversion rate?",
+  "expected_numeric_value": 0.06,
+  "tolerance": 1e-06,
+  "explanation": "30 divided by 500 equals 0.06, or 6%. The denominator must represent eligible visitors."
+}

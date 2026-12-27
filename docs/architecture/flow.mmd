@@ -1,0 +1,19 @@
+flowchart TD
+  U[User request] --> F[Frame]
+  F --> P[Editable analysis plan]
+  P --> A{User approval}
+  A -->|No| E[Revise or cancel]
+  A -->|Yes| I[Ingest]
+  I --> V1[Verify source]
+  V1 --> PR[Profile]
+  PR --> R[Repair preview if needed]
+  R --> A2{Approve material changes}
+  A2 -->|Yes| EX[Explore]
+  A2 -->|No| EX
+  EX --> M[Method]
+  M --> T[Test or Model]
+  T --> RV[Review]
+  RV --> V2[Verify findings]
+  V2 --> D[Decide]
+  D --> DL[Deliver]
+  DL --> C[Coach / learn]

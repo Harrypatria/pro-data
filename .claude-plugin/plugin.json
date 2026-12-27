@@ -1,0 +1,8 @@
+{
+  "name": "clarify",
+  "version": "0.1.0",
+  "description": "Portable analytical workflow skills for data ingestion, profiling, exploration, testing, modelling, explanation and verification.",
+  "skills": "./skills",
+  "license": "Apache-2.0",
+  "keywords": ["data-analysis", "research", "statistics", "data-quality", "provenance", "crisp-dm"]
+}

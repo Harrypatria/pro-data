@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "External Source Record",
+  "type": "object",
+  "required": [
+    "source_id",
+    "title",
+    "publisher",
+    "url",
+    "retrieved_at",
+    "relevance_note"
+  ],
+  "properties": {
+    "source_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "author": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "publisher": {
+      "type": "string"
+    },
+    "publication_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "retrieved_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "relevance_note": {
+      "type": "string"
+    },
+    "quality_assessment": {
+      "type": "string"
+    },
+    "claims_supported": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

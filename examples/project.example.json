@@ -1,0 +1,16 @@
+{
+  "project_id": "00000000-0000-4000-8000-000000000001",
+  "name": "Example campaign analysis",
+  "objective": "Understand whether campaign outcomes differ",
+  "research_question": "How do conversion rates differ between campaign groups?",
+  "user_level": "beginner",
+  "data_sources": [],
+  "privacy": {
+    "external_llm_data_sharing": false,
+    "retention_days": 30
+  },
+  "workflow": {
+    "methodology": "crisp_dm",
+    "require_plan_approval": true
+  }
+}

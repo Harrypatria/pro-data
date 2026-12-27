@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://clarify.example/schemas/analysis-plan.schema.json",
+  "title": "Clarify Analysis Plan",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "plan_id",
+    "project_id",
+    "objective",
+    "research_question",
+    "success_criteria",
+    "proposed_steps",
+    "assumptions_to_confirm",
+    "approval_required",
+    "status"
+  ],
+  "properties": {
+    "plan_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "project_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "objective": {
+      "type": "string",
+      "minLength": 1
+    },
+    "research_question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "success_criteria": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "proposed_steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "assumptions_to_confirm": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "approval_required": {
+      "type": "boolean"
+    },
+    "status": {
+      "enum": [
+        "proposed",
+        "approved",
+        "executing",
+        "validating",
+        "completed",
+        "needs_review",
+        "blocked",
+        "failed",
+        "cancelled"
+      ]
+    }
+  }
+}

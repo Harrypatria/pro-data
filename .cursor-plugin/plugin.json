@@ -1,0 +1,7 @@
+{
+  "name": "clarify",
+  "version": "0.1.0",
+  "description": "Analytical workflow skills for data and research tasks.",
+  "skills": "./skills",
+  "license": "Apache-2.0"
+}

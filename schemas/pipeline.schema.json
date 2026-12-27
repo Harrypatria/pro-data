@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Clarify Pipeline",
+  "type": "object",
+  "required": [
+    "pipeline_id",
+    "methodology",
+    "stages"
+  ],
+  "properties": {
+    "pipeline_id": {
+      "type": "string"
+    },
+    "methodology": {
+      "enum": [
+        "crisp_dm",
+        "iterative",
+        "custom"
+      ]
+    },
+    "stages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "stage_id",
+          "name",
+          "status"
+        ],
+        "properties": {
+          "stage_id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "pending",
+              "active",
+              "completed",
+              "blocked",
+              "skipped_with_reason"
+            ]
+          },
+          "skip_reason": {
+            "type": "string"
+          },
+          "artifact_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

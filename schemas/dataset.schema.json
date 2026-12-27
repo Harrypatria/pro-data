@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Clarify Dataset Descriptor",
+  "type": "object",
+  "required": [
+    "dataset_id",
+    "source_id",
+    "format",
+    "schema",
+    "created_at"
+  ],
+  "properties": {
+    "dataset_id": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "format": {
+      "enum": [
+        "csv",
+        "tsv",
+        "xls",
+        "xlsx",
+        "postgresql",
+        "sql",
+        "dbt",
+        "parquet",
+        "json",
+        "unknown"
+      ]
+    },
+    "row_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "schema": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "logical_type"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "logical_type": {
+            "type": "string"
+          },
+          "nullable": {
+            "type": "boolean"
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "content_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-fA-F0-9]{64}$"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_location_redacted": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sensitivity_labels": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+:root {
+  color-scheme: light;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --accent: #334155;
+  --success-bg: #ecfdf5;
+  --success-text: #065f46;
+  --warning-bg: #fffbeb;
+  --warning-text: #92400e;
+  --blocked-bg: #fef2f2;
+  --blocked-text: #991b1b;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
+.container { max-width: 920px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+.report-header { border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; margin-bottom: 2rem; }
+.eyebrow { font-size: .75rem; letter-spacing: .12em; font-weight: 700; color: var(--muted); }
+h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.15; margin: .4rem 0; }
+h2 { font-size: 1.2rem; margin-top: 2rem; }
+h3 { font-size: 1rem; margin-top: 0; }
+.muted { color: var(--muted); }
+.card, section { background: var(--surface); }
+.card { border: 1px solid var(--border); border-radius: .75rem; padding: 1rem; margin: .75rem 0; }
+.status { display: inline-block; border-radius: 999px; padding: .25rem .7rem; font-size: .8rem; font-weight: 650; }
+.status-passed { background: var(--success-bg); color: var(--success-text); }
+.status-warning { background: var(--warning-bg); color: var(--warning-text); }
+.status-blocked { background: var(--blocked-bg); color: var(--blocked-text); }
+.definition-list { display: grid; grid-template-columns: minmax(7rem, 10rem) 1fr; gap: .5rem 1rem; }
+dt { color: var(--muted); }
+dd { margin: 0; }
+a { color: var(--accent); }
+footer { border-top: 1px solid var(--border); margin-top: 3rem; padding-top: 1rem; color: var(--muted); font-size: .85rem; }
+@media (max-width: 560px) {
+  .container { padding: 1.25rem .9rem 3rem; }
+  .definition-list { grid-template-columns: 1fr; gap: .15rem; }
+  dd { margin-bottom: .65rem; }
+}
+@media print {
+  body { background: #fff; }
+  .container { max-width: none; padding: 0; }
+  .card { break-inside: avoid; }
+}
