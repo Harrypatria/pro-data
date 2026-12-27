@@ -1,5 +1,5 @@
 {
-  "name": "pro-data",
+  "name": "senior-data",
   "version": "0.1.0",
   "description": "pro-data: evidence-led analytical Agent Skills (ingest, profile, explore, test, model, explain, verify) with a deterministic Rust-backed CSV workflow. Installer copies the skills into any Claude Code / Codex / Cursor / Gemini / OpenCode / Copilot host.",
   "keywords": [

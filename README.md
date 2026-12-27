@@ -28,12 +28,12 @@ All three phases are represented in the repository simultaneously. The implement
 ## Install
 
 ```bash
-npx pro-data install              # mirrors skills/ into all six host dirs
-npx pro-data install --host claude --target .
-npx pro-data install --dry-run
+npx senior-data install              # mirrors skills/ into all six host dirs
+npx senior-data install --host claude --target .
+npx senior-data install --dry-run
 ```
 
-Installer source: [`cli/index.mjs`](cli/index.mjs). It copies only the eight `skills/` directories into the host adapter paths (`.claude/skills/`, `.codex/skills/`, `.cursor/skills/`, `.gemini/skills/`, `.opencode/skills/`, `.github/skills/`). It does not install the Rust CLI; build that with `cargo build -p pro-data-cli` from a repo clone.
+Published on npm as [`senior-data`](https://www.npmjs.com/package/senior-data). Installer source: [`cli/index.mjs`](cli/index.mjs). It copies only the eight `skills/` directories into the host adapter paths (`.claude/skills/`, `.codex/skills/`, `.cursor/skills/`, `.gemini/skills/`, `.opencode/skills/`, `.github/skills/`). It does not install the Rust CLI; build that with `cargo build -p pro-data-cli` from a repo clone.
 
 ## Without vs. with pro-data — at a glance
 
