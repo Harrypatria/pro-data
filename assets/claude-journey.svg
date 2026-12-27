@@ -1,0 +1,297 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 664" width="1200" height="664" role="img" aria-labelledby="cj-title cj-desc">
+  <title id="cj-title">Claude AI /senior-data Comparison</title>
+  <desc id="cj-desc">Animated side-by-side comparison of plain prompt versus /senior-data subskills on meter.csv featuring grounded data tables, mean-distortion versus IQR bar graphs, and a bottom delta strip.</desc>
+  <defs>
+    <style>
+      :root {
+        --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+        --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+        --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+        --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+        --accent: #3B82F6; --accent-hi: #93C5FD; --accent-soft: rgba(59,130,246,0.12);
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+          --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+          --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+          --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+          --accent: #1D4ED8; --accent-hi: #3B82F6; --accent-soft: rgba(29,78,216,0.09);
+        }
+      }
+      .cj-sans { font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .cj-mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .cj-cursor { animation: cjBlink 1s step-end infinite; }
+      .cj-p1 { opacity: 0; animation: cjP1 14s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .cj-p2 { opacity: 0; animation: cjP2 14s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .cj-p3 { opacity: 0; animation: cjP3 14s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .cj-p4 { opacity: 0; animation: cjP4 14s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .cj-p5 { opacity: 0; animation: cjP5 14s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .cj-delta { opacity: 0; animation: cjDelta 14s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .cj-bar { transform-box: fill-box; transform-origin: left center; animation: cjGrow 14s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .cj-glow { animation: cjPulse 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes cjBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes cjPulse { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.45; } }
+      @keyframes cjGrow { 0%, 14% { transform: scaleX(0.08); opacity: 0.35; } 28%, 85% { transform: scaleX(1); opacity: 1; } 95%, 100% { transform: scaleX(0.08); opacity: 0.35; } }
+      @keyframes cjP1 { 0%, 2% { opacity: 0; transform: translateY(5px); } 7%, 85% { opacity: 1; transform: translateY(0); } 95%, 100% { opacity: 0; transform: translateY(2px); } }
+      @keyframes cjP2 { 0%, 7% { opacity: 0; transform: translateY(5px); } 12%, 85% { opacity: 1; transform: translateY(0); } 95%, 100% { opacity: 0; transform: translateY(2px); } }
+      @keyframes cjP3 { 0%, 12% { opacity: 0; transform: translateY(5px); } 18%, 85% { opacity: 1; transform: translateY(0); } 95%, 100% { opacity: 0; transform: translateY(2px); } }
+      @keyframes cjP4 { 0%, 18% { opacity: 0; transform: translateY(5px); } 24%, 85% { opacity: 1; transform: translateY(0); } 95%, 100% { opacity: 0; transform: translateY(2px); } }
+      @keyframes cjP5 { 0%, 24% { opacity: 0; transform: translateY(5px); } 30%, 85% { opacity: 1; transform: translateY(0); } 95%, 100% { opacity: 0; transform: translateY(2px); } }
+      @keyframes cjDelta { 0%, 28% { opacity: 0; transform: translateY(5px); } 34%, 85% { opacity: 1; transform: translateY(0); } 95%, 100% { opacity: 0; transform: translateY(2px); } }
+      @media (prefers-reduced-motion: reduce) {
+        .cj-cursor, .cj-p1, .cj-p2, .cj-p3, .cj-p4, .cj-p5, .cj-delta, .cj-bar, .cj-glow {
+          animation: none !important;
+          stroke-dashoffset: 0 !important;
+          transform: none !important;
+          opacity: 1 !important;
+        }
+      }
+    </style>
+    <linearGradient id="cj-top-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="var(--accent)"/>
+      <stop offset="100%" stop-color="var(--accent-hi)"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Header -->
+  <text x="34" y="42" class="cj-sans" font-size="25" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">CLAUDE AI · /SENIOR-DATA</text>
+  <text x="1166" y="40" text-anchor="end" class="cj-mono" font-size="9.5" font-weight="600" fill="var(--accent)">PLAIN VS. SUBSKILLS · TABLE &amp; GRAPH</text>
+  <line x1="34" y1="54" x2="1166" y2="54" stroke="var(--rule)" stroke-width="1"/>
+
+  <!-- LEFT WINDOW: PLAIN PROMPT (x=34..574, y=72..566) -->
+  <g>
+    <rect x="34" y="72" width="540" height="494" rx="10" fill="none" stroke="var(--rule)" stroke-width="1.2"/>
+    <line x1="34" y1="106" x2="574" y2="106" stroke="var(--rule)" stroke-width="1"/>
+    <text x="52" y="93" class="cj-mono" font-size="9.6" font-weight="700" fill="var(--muted)">Plain Prompt</text>
+    <text x="556" y="93" text-anchor="end" class="cj-mono" font-size="8.6" fill="var(--g3)">0 SKILLS</text>
+
+    <!-- User prompt -->
+    <g transform="translate(52, 120)">
+      <g class="cj-p1">
+        <rect width="504" height="42" rx="6" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="0.9"/>
+        <text x="14" y="25" class="cj-sans" font-size="11.4" fill="var(--ink-2)">"Analyze meter.csv. Switch to Economy7?"</text>
+      </g>
+    </g>
+
+    <!-- Concise Raw Findings -->
+    <g transform="translate(52, 174)">
+      <g class="cj-p2">
+        <rect width="504" height="58" rx="6" fill="none" stroke="var(--rule)" stroke-width="0.9" stroke-dasharray="3 3"/>
+        <text x="14" y="19" class="cj-mono" font-size="8.2" font-weight="700" fill="var(--muted)">SKIPPED CHECKS</text>
+        <text x="490" y="19" text-anchor="end" class="cj-mono" font-size="8" fill="var(--g3)">NO HASH</text>
+        <text x="14" y="36" class="cj-sans" font-size="11" fill="var(--muted)">"10 rows loaded. Data looks clean."</text>
+        <text x="14" y="50" class="cj-mono" font-size="8" fill="var(--g3)">Missed: dup M-001 · null row · sentinel 9999.9</text>
+      </g>
+    </g>
+
+    <!-- Grounded Mini Table (Plain Unflagged) -->
+    <g transform="translate(52, 246)">
+      <g class="cj-p3">
+        <text x="0" y="0" class="cj-mono" font-size="7.8" font-weight="700" letter-spacing="0.06em" fill="var(--muted)">TABLE · UNFLAGGED METER.CSV</text>
+        <rect x="0" y="8" width="504" height="106" rx="5" fill="none" stroke="var(--rule)" stroke-width="0.9"/>
+        <line x1="0" y1="30" x2="504" y2="30" stroke="var(--rule)" stroke-width="0.9"/>
+        <g class="cj-mono" font-size="7.8" font-weight="700" fill="var(--muted)">
+          <text x="14" y="22">ROW</text>
+          <text x="116" y="22">FIELD</text>
+          <text x="274" y="22" text-anchor="end">VALUE</text>
+          <text x="490" y="22" text-anchor="end">STATUS</text>
+        </g>
+        <g class="cj-mono" font-size="8.4" fill="var(--ink-2)">
+          <text x="14" y="47">M-001 (dup)</text>
+          <text x="116" y="47">meter_id</text>
+          <text x="274" y="47" text-anchor="end">dup: 1</text>
+          <text x="490" y="47" text-anchor="end" fill="var(--g3)">ok (assumed)</text>
+          <line x1="0" y1="54" x2="504" y2="54" stroke="var(--rule)" stroke-width="0.6"/>
+
+          <text x="14" y="70">null row</text>
+          <text x="116" y="70">reading_kwh</text>
+          <text x="274" y="70" text-anchor="end" fill="var(--g3)">blank</text>
+          <text x="490" y="70" text-anchor="end" fill="var(--g3)">ignored</text>
+          <line x1="0" y1="77" x2="504" y2="77" stroke="var(--rule)" stroke-width="0.6"/>
+
+          <text x="14" y="93">sentinel</text>
+          <text x="116" y="93">reading_kwh</text>
+          <text x="274" y="93" text-anchor="end">9999.9</text>
+          <text x="490" y="93" text-anchor="end" fill="var(--g3)">used in mean</text>
+          <line x1="0" y1="100" x2="504" y2="100" stroke="var(--rule)" stroke-width="0.6"/>
+        </g>
+        <text x="14" y="110" class="cj-mono" font-size="7.4" fill="var(--g3)">Raw mean: 1254 · sd: 3280 (unflagged)</text>
+      </g>
+    </g>
+
+    <!-- Mini Graph (Skewed Raw Mean) -->
+    <g transform="translate(52, 384)">
+      <g class="cj-p4">
+        <text x="0" y="0" class="cj-mono" font-size="7.8" font-weight="700" letter-spacing="0.06em" fill="var(--muted)">GRAPH · SPREAD VS. MEAN (RAW)</text>
+        <rect x="0" y="8" width="504" height="82" rx="5" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="0.9"/>
+
+        <text x="14" y="34" class="cj-mono" font-size="8" fill="var(--muted)">Spread (sd)</text>
+        <rect x="118" y="24" width="300" height="12" rx="2" fill="var(--track)"/>
+        <rect class="cj-bar" x="118" y="24" width="276" height="12" rx="2" fill="var(--g2)"/>
+        <text x="490" y="34" text-anchor="end" class="cj-mono" font-size="8.2" font-weight="700" fill="var(--ink-2)">3280</text>
+
+        <text x="14" y="58" class="cj-mono" font-size="8" fill="var(--muted)">Raw mean</text>
+        <rect x="118" y="48" width="300" height="12" rx="2" fill="var(--track)"/>
+        <rect class="cj-bar" x="118" y="48" width="106" height="12" rx="2" fill="var(--g4)"/>
+        <text x="490" y="58" text-anchor="end" class="cj-mono" font-size="8" fill="var(--muted)">1254</text>
+
+        <text x="14" y="78" class="cj-mono" font-size="7.6" fill="var(--g3)">sd 3280 &gt;&gt; mean 1254 ignored · p=0.03 claimed</text>
+      </g>
+    </g>
+
+    <!-- Verdict -->
+    <g transform="translate(52, 488)">
+      <g class="cj-p5">
+        <rect width="504" height="62" rx="6" fill="var(--sigil-bg)" stroke="var(--g3)" stroke-width="1.2" stroke-dasharray="4 3"/>
+        <text x="14" y="20" class="cj-mono" font-size="8.4" font-weight="700" fill="var(--g2)">FALSE SIGN-OFF</text>
+        <text x="490" y="20" text-anchor="end" class="cj-mono" font-size="8" fill="var(--g3)">NO APPROVAL</text>
+        <text x="14" y="40" class="cj-sans" font-size="12" font-weight="600" fill="var(--ink-2)">"Yes, ready to send. Switch tariffs."</text>
+        <text x="14" y="53" class="cj-mono" font-size="7.6" fill="var(--muted)">Recommendation built on error code 9999.9.</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- CENTER VS MEDALLION -->
+  <line x1="600" y1="84" x2="600" y2="294" stroke="var(--rule)" stroke-width="1"/>
+  <circle cx="600" cy="319" r="18" fill="var(--node-bg)" stroke="var(--accent)" stroke-width="1.6"/>
+  <text x="600" y="322.5" text-anchor="middle" class="cj-mono" font-size="9.5" font-weight="800" fill="var(--accent)">VS</text>
+  <line x1="600" y1="344" x2="600" y2="556" stroke="var(--rule)" stroke-width="1"/>
+
+  <!-- RIGHT WINDOW: /SENIOR-DATA ACTIVE (x=626..1166, y=72..566) -->
+  <g>
+    <rect x="626" y="72" width="540" height="494" rx="10" fill="none" stroke="var(--accent)" stroke-opacity="0.75" stroke-width="1.5"/>
+    <line x1="628" y1="73" x2="1164" y2="73" stroke="url(#cj-top-grad)" stroke-width="3" stroke-linecap="round"/>
+    <line x1="626" y1="106" x2="1166" y2="106" stroke="var(--rule)" stroke-width="1"/>
+    <text x="644" y="93" class="cj-mono" font-size="9.6" font-weight="700" fill="var(--accent)">/senior-data active</text>
+    <text x="1148" y="93" text-anchor="end" class="cj-mono" font-size="8.6" font-weight="700" fill="var(--accent)">8 SKILLS</text>
+
+    <!-- User prompt -->
+    <g transform="translate(644, 120)">
+      <g class="cj-p1">
+        <rect width="504" height="42" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-opacity="0.55" stroke-width="1"/>
+        <text x="14" y="25" class="cj-mono" font-size="11.2" font-weight="700" fill="var(--accent)">/senior-data</text>
+        <rect class="cj-cursor" x="102" y="14" width="5.5" height="13" fill="var(--accent)"/>
+        <text x="115" y="25" class="cj-sans" font-size="11.3" font-weight="600" fill="var(--ink)">Analyze meter.csv. Switch to Economy7?</text>
+      </g>
+    </g>
+
+    <!-- Concise Subskill Pipeline Stamp -->
+    <g transform="translate(644, 174)">
+      <g class="cj-p2">
+        <rect width="504" height="58" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-opacity="0.5" stroke-width="1"/>
+        <circle class="cj-glow" cx="18" cy="20" r="4" fill="var(--accent)"/>
+        <text x="30" y="23" class="cj-mono" font-size="8.2" font-weight="700" fill="var(--accent)">SUBSKILLS EXECUTED</text>
+        <text x="490" y="23" text-anchor="end" class="cj-mono" font-size="8" font-weight="700" fill="var(--accent)">SHA-256 LOCKED</text>
+        <text x="16" y="42" class="cj-mono" font-size="8.4" fill="var(--ink)">01 ingest -&gt; 02 profile -&gt; 03 test -&gt; 04 verify (BLOCKED)</text>
+      </g>
+    </g>
+
+    <!-- Grounded Mini Table (Verified Audit Flags) -->
+    <g transform="translate(644, 246)">
+      <g class="cj-p3">
+        <text x="0" y="0" class="cj-mono" font-size="7.8" font-weight="700" letter-spacing="0.06em" fill="var(--accent)">TABLE · AUDITED METER.CSV</text>
+        <rect x="0" y="8" width="504" height="106" rx="5" fill="none" stroke="var(--accent)" stroke-opacity="0.55" stroke-width="1"/>
+        <line x1="0" y1="30" x2="504" y2="30" stroke="var(--rule)" stroke-width="0.9"/>
+        <g class="cj-mono" font-size="7.8" font-weight="700" fill="var(--accent)">
+          <text x="14" y="22">ROW</text>
+          <text x="116" y="22">FIELD</text>
+          <text x="274" y="22" text-anchor="end">VALUE</text>
+          <text x="490" y="22" text-anchor="end">CHECK</text>
+        </g>
+        <g class="cj-mono" font-size="8.4" fill="var(--ink)">
+          <text x="14" y="47">M-001 (dup)</text>
+          <text x="116" y="47">meter_id</text>
+          <text x="274" y="47" text-anchor="end">dup: 1</text>
+          <text x="490" y="47" text-anchor="end" font-weight="700" fill="var(--accent)">DUP CAUGHT</text>
+          <line x1="0" y1="54" x2="504" y2="54" stroke="var(--rule)" stroke-width="0.6"/>
+
+          <text x="14" y="70">null row</text>
+          <text x="116" y="70">reading_kwh</text>
+          <text x="274" y="70" text-anchor="end" fill="var(--muted)">null: 1</text>
+          <text x="490" y="70" text-anchor="end" font-weight="700" fill="var(--ink-2)">NULL FLAGGED</text>
+          <line x1="0" y1="77" x2="504" y2="77" stroke="var(--rule)" stroke-width="0.6"/>
+
+          <rect x="1" y="78" width="502" height="21" fill="var(--accent-soft)"/>
+          <text x="14" y="93" font-weight="700">sentinel</text>
+          <text x="116" y="93">reading_kwh</text>
+          <text x="274" y="93" text-anchor="end" font-weight="700" fill="var(--accent)">9999.9</text>
+          <text x="490" y="93" text-anchor="end" font-weight="700" fill="var(--accent)">SENTINEL BLOCK</text>
+          <line x1="0" y1="100" x2="504" y2="100" stroke="var(--rule)" stroke-width="0.6"/>
+        </g>
+        <text x="14" y="110" class="cj-mono" font-size="7.4" fill="var(--accent)">IQR fence: 5.65..341.25 kWh · warning n=9</text>
+      </g>
+    </g>
+
+    <!-- Mini Graph (IQR Gate Isolation) -->
+    <g transform="translate(644, 384)">
+      <g class="cj-p4">
+        <text x="0" y="0" class="cj-mono" font-size="7.8" font-weight="700" letter-spacing="0.06em" fill="var(--accent)">GRAPH · IQR BOUNDARY &amp; ISOLATION</text>
+        <rect x="0" y="8" width="504" height="82" rx="5" fill="var(--accent-soft)" stroke="var(--accent)" stroke-opacity="0.45" stroke-width="0.9"/>
+
+        <!-- Vertical dashed IQR upper fence line across bars -->
+        <line x1="256" y1="16" x2="256" y2="66" stroke="var(--accent)" stroke-width="1.3" stroke-dasharray="3 2"/>
+        <text x="256" y="79" text-anchor="middle" class="cj-mono" font-size="7.2" font-weight="700" fill="var(--accent)">IQR 341.25</text>
+
+        <text x="14" y="34" class="cj-mono" font-size="8" fill="var(--ink-2)">Valid meters</text>
+        <rect x="118" y="24" width="300" height="12" rx="2" fill="var(--track)"/>
+        <rect class="cj-bar" x="118" y="24" width="118" height="12" rx="2" fill="var(--accent)" fill-opacity="0.88"/>
+        <text x="490" y="34" text-anchor="end" class="cj-mono" font-size="8" font-weight="700" fill="var(--ink)">in bounds</text>
+
+        <text x="14" y="58" class="cj-mono" font-size="8" fill="var(--accent)" font-weight="700">Sentinel spike</text>
+        <rect x="118" y="48" width="300" height="12" rx="2" fill="var(--track)"/>
+        <rect class="cj-bar" x="260" y="48" width="154" height="12" rx="2" fill="none" stroke="var(--accent)" stroke-width="1.3" stroke-dasharray="4 2"/>
+        <text x="490" y="58" text-anchor="end" class="cj-mono" font-size="8.2" font-weight="700" fill="var(--accent)">9999.9</text>
+      </g>
+    </g>
+
+    <!-- Verdict -->
+    <g transform="translate(644, 488)">
+      <g class="cj-p5">
+        <rect width="504" height="62" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.4"/>
+        <text x="14" y="20" class="cj-mono" font-size="8.4" font-weight="700" fill="var(--accent)">HONEST BLOCK</text>
+        <text x="490" y="20" text-anchor="end" class="cj-mono" font-size="8" font-weight="700" fill="var(--accent)">BLOCKED</text>
+        <text x="14" y="40" class="cj-sans" font-size="12" font-weight="700" fill="var(--ink)">"Cannot recommend yet. Confirm 9999.9."</text>
+        <text x="14" y="53" class="cj-mono" font-size="7.6" fill="var(--muted)">Approval required before modeling runs.</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- BOTTOM VISUAL DELTA STRIP -->
+  <g transform="translate(34, 586)">
+    <g class="cj-delta">
+      <rect width="1132" height="58" rx="8" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1"/>
+
+      <g transform="translate(26, 22)">
+        <text x="0" y="0" class="cj-mono" font-size="7.8" font-weight="700" fill="var(--muted)">M-001 DUP</text>
+        <text x="0" y="19" class="cj-mono" font-size="11.2" fill="var(--g3)">missed</text>
+        <text x="54" y="19" class="cj-mono" font-size="11" fill="var(--muted)">-&gt;</text>
+        <text x="78" y="19" class="cj-mono" font-size="11.5" font-weight="700" fill="var(--accent)">caught</text>
+      </g>
+      <line x1="286" y1="12" x2="286" y2="46" stroke="var(--rule)" stroke-width="1"/>
+
+      <g transform="translate(312, 22)">
+        <text x="0" y="0" class="cj-mono" font-size="7.8" font-weight="700" fill="var(--muted)">9999.9 SENTINEL</text>
+        <text x="0" y="19" class="cj-mono" font-size="11.2" fill="var(--g3)">averaged</text>
+        <text x="68" y="19" class="cj-mono" font-size="11" fill="var(--muted)">-&gt;</text>
+        <text x="92" y="19" class="cj-mono" font-size="11.5" font-weight="700" fill="var(--accent)">flagged</text>
+      </g>
+      <line x1="572" y1="12" x2="572" y2="46" stroke="var(--rule)" stroke-width="1"/>
+
+      <g transform="translate(598, 22)">
+        <text x="0" y="0" class="cj-mono" font-size="7.8" font-weight="700" fill="var(--muted)">PROVENANCE</text>
+        <text x="0" y="19" class="cj-mono" font-size="11.2" fill="var(--g3)">none</text>
+        <text x="42" y="19" class="cj-mono" font-size="11" fill="var(--muted)">-&gt;</text>
+        <text x="66" y="19" class="cj-mono" font-size="11.5" font-weight="700" fill="var(--accent)">SHA-256</text>
+      </g>
+      <line x1="858" y1="12" x2="858" y2="46" stroke="var(--rule)" stroke-width="1"/>
+
+      <g transform="translate(884, 22)">
+        <text x="0" y="0" class="cj-mono" font-size="7.8" font-weight="700" fill="var(--muted)">VERDICT</text>
+        <text x="0" y="19" class="cj-mono" font-size="11.2" fill="var(--g3)">"Yes"</text>
+        <text x="48" y="19" class="cj-mono" font-size="11" fill="var(--muted)">-&gt;</text>
+        <text x="72" y="19" class="cj-mono" font-size="11.5" font-weight="700" fill="var(--accent)">BLOCKED</text>
+      </g>
+    </g>
+  </g>
+</svg>

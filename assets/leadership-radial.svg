@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 412" width="1200" height="412" role="img" aria-labelledby="lr-title lr-desc">
+  <title id="lr-title">Showcases and Harnesses Radial Chart</title>
+  <desc id="lr-desc">Concentric 270-degree radial chart with meter.csv proof and six supported agent harnesses.</desc>
+  <defs>
+    <style>
+      :root {
+        --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+        --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+        --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+        --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+        --accent: #3B82F6; --accent-hi: #93C5FD; --accent-soft: rgba(59,130,246,0.12);
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+          --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+          --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+          --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+          --accent: #1D4ED8; --accent-hi: #3B82F6; --accent-soft: rgba(29,78,216,0.09);
+        }
+      }
+      .lr-sans { font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .lr-mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .lr-arc { stroke-dasharray: 100; stroke-dashoffset: 100; animation: lrDraw 11s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .lr-d1 { animation-delay: 0s; } .lr-d2 { animation-delay: 0.14s; } .lr-d3 { animation-delay: 0.28s; }
+      .lr-d4 { animation-delay: 0.42s; } .lr-d5 { animation-delay: 0.56s; } .lr-d6 { animation-delay: 0.70s; }
+      .lr-fade { opacity: 0; animation: lrFade 11s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      @keyframes lrDraw { 0% { stroke-dashoffset: 100; opacity: 0.2; } 20%, 78% { stroke-dashoffset: 0; opacity: 1; } 94%, 100% { stroke-dashoffset: 100; opacity: 0.2; } }
+      @keyframes lrFade { 0% { opacity: 0; } 18%, 78% { opacity: 1; } 94%, 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .lr-arc, .lr-fade {
+          animation: none !important;
+          stroke-dashoffset: 0 !important;
+          transform: none !important;
+          opacity: 1 !important;
+        }
+      }
+    </style>
+    <filter id="lr-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <text x="34" y="42" class="lr-sans" font-size="26" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">SHOWCASES &amp; HARNESSES</text>
+  <text x="1166" y="40" text-anchor="end" class="lr-mono" font-size="9.6" font-weight="600" fill="var(--muted)">METER.CSV · 6 HOSTS</text>
+  <line x1="34" y1="54" x2="1166" y2="54" stroke="var(--rule)" stroke-width="1"/>
+
+  <g fill="none" stroke-width="9.5" stroke-linecap="round">
+    <path d="M 290 82 A 148 148 0 1 1 142 230" stroke="var(--track)"/>
+    <path d="M 290 102 A 128 128 0 1 1 162 230" stroke="var(--track)"/>
+    <path d="M 290 122 A 108 108 0 1 1 182 230" stroke="var(--track)"/>
+    <path d="M 290 142 A 88 88 0 1 1 202 230" stroke="var(--track)"/>
+    <path d="M 290 162 A 68 68 0 1 1 222 230" stroke="var(--track)"/>
+    <path d="M 290 182 A 48 48 0 1 1 242 230" stroke="var(--track)"/>
+
+    <path pathLength="100" class="lr-arc lr-d1" d="M 290 82 A 148 148 0 1 1 147.9 271.3" stroke="var(--accent)" filter="url(#lr-glow)"/>
+    <path pathLength="100" class="lr-arc lr-d2" d="M 290 102 A 128 128 0 1 1 181.9 298.6" stroke="var(--g1)"/>
+    <path pathLength="100" class="lr-arc lr-d3" d="M 290 122 A 108 108 0 1 1 226.5 317.4" stroke="var(--g1)"/>
+    <path pathLength="100" class="lr-arc lr-d4" d="M 290 142 A 88 88 0 1 1 268.1 315.2" stroke="var(--g2)"/>
+    <path pathLength="100" class="lr-arc lr-d5" d="M 290 162 A 68 68 0 0 1 304.8 296.4" stroke="var(--g3)"/>
+    <path pathLength="100" class="lr-arc lr-d6" d="M 290 182 A 48 48 0 0 1 317.0 269.7" stroke="var(--g4)"/>
+  </g>
+
+  <g class="lr-fade">
+    <text x="276" y="85.5" text-anchor="end" class="lr-mono" font-size="9.5" font-weight="700" fill="var(--accent)">Skills · 8</text>
+    <text x="276" y="105.5" text-anchor="end" class="lr-mono" font-size="9.2" fill="var(--ink)">Modules · 12</text>
+    <text x="276" y="125.5" text-anchor="end" class="lr-mono" font-size="9.2" fill="var(--ink-2)">P0-P2 · 11</text>
+    <text x="276" y="145.5" text-anchor="end" class="lr-mono" font-size="9.2" fill="var(--muted)">Principles · 8</text>
+    <text x="276" y="165.5" text-anchor="end" class="lr-mono" font-size="9.2" fill="var(--muted)">Hosts · 6</text>
+    <text x="276" y="185.5" text-anchor="end" class="lr-mono" font-size="9.2" fill="var(--g3)">CI · 5</text>
+
+    <circle cx="290" cy="230" r="24" fill="var(--sigil-bg)" stroke="var(--rule)" stroke-width="1"/>
+    <text x="290" y="227" text-anchor="middle" class="lr-sans" font-size="13" font-weight="800" fill="var(--accent)">8/8</text>
+    <text x="290" y="239" text-anchor="middle" class="lr-mono" font-size="7.2" fill="var(--muted)">SKILLS</text>
+  </g>
+
+  <line x1="484" y1="80" x2="484" y2="366" stroke="var(--rule)" stroke-width="1"/>
+
+  <g transform="translate(514, 84)">
+    <g class="lr-fade">
+      <text x="0" y="10" class="lr-mono" font-size="9.2" font-weight="700" letter-spacing="0.1em" fill="var(--accent)">METER.CSV PROOF</text>
+      <line x1="0" y1="20" x2="310" y2="20" stroke="var(--rule)" stroke-width="1"/>
+      <text x="0" y="44" class="lr-mono" font-size="10.2" font-weight="600" fill="var(--ink)">ingest</text>
+      <text x="310" y="44" text-anchor="end" class="lr-mono" font-size="9" fill="var(--muted)">SHA-256 · 50 MiB</text>
+      <line x1="0" y1="56" x2="310" y2="56" stroke="var(--rule)" stroke-width="0.7"/>
+      <text x="0" y="80" class="lr-mono" font-size="10.2" font-weight="600" fill="var(--ink)">profile</text>
+      <text x="310" y="80" text-anchor="end" class="lr-mono" font-size="9" fill="var(--muted)">dup=1 · null=1</text>
+      <line x1="0" y1="92" x2="310" y2="92" stroke="var(--rule)" stroke-width="0.7"/>
+      <text x="0" y="116" class="lr-mono" font-size="10.2" font-weight="600" fill="var(--ink)">explore</text>
+      <text x="310" y="116" text-anchor="end" class="lr-mono" font-size="9" fill="var(--muted)">9999.9 flagged</text>
+      <line x1="0" y1="128" x2="310" y2="128" stroke="var(--rule)" stroke-width="0.7"/>
+      <text x="0" y="152" class="lr-mono" font-size="10.2" font-weight="600" fill="var(--ink)">test</text>
+      <text x="310" y="152" text-anchor="end" class="lr-mono" font-size="9" fill="var(--muted)">warning · IQR</text>
+      <line x1="0" y1="164" x2="310" y2="164" stroke="var(--rule)" stroke-width="0.7"/>
+      <text x="0" y="188" class="lr-mono" font-size="10.2" font-weight="600" fill="var(--ink)">model</text>
+      <text x="310" y="188" text-anchor="end" class="lr-mono" font-size="9" fill="var(--muted)">proposed · gated</text>
+      <line x1="0" y1="200" x2="310" y2="200" stroke="var(--rule)" stroke-width="0.7"/>
+      <text x="0" y="224" class="lr-mono" font-size="10.2" font-weight="600" fill="var(--ink)">explain</text>
+      <text x="310" y="224" text-anchor="end" class="lr-mono" font-size="9" fill="var(--muted)">cited cells only</text>
+      <line x1="0" y1="236" x2="310" y2="236" stroke="var(--rule)" stroke-width="0.7"/>
+      <text x="0" y="260" class="lr-mono" font-size="10.2" font-weight="700" fill="var(--accent)">verify</text>
+      <text x="310" y="260" text-anchor="end" class="lr-mono" font-size="9" font-weight="700" fill="var(--accent)">blocked</text>
+      <line x1="0" y1="272" x2="310" y2="272" stroke="var(--accent)" stroke-opacity="0.45" stroke-width="0.9"/>
+    </g>
+  </g>
+
+  <g transform="translate(862, 84)">
+    <g class="lr-fade">
+      <text x="0" y="10" class="lr-mono" font-size="9.2" font-weight="700" letter-spacing="0.1em" fill="var(--ink)">6 AGENT HARNESSES</text>
+      <line x1="0" y1="20" x2="304" y2="20" stroke="var(--rule)" stroke-width="1"/>
+      <text x="0" y="44" class="lr-sans" font-size="12" font-weight="600" fill="var(--ink)">Claude Code</text>
+      <text x="304" y="44" text-anchor="end" class="lr-mono" font-size="9" fill="var(--muted)">.claude/skills/</text>
+      <line x1="0" y1="56" x2="304" y2="56" stroke="var(--rule)" stroke-width="0.7"/>
+      <text x="0" y="80" class="lr-sans" font-size="12" font-weight="600" fill="var(--ink)">OpenAI Codex</text>
+      <text x="304" y="80" text-anchor="end" class="lr-mono" font-size="9" fill="var(--muted)">.codex/skills/</text>
+      <line x1="0" y1="92" x2="304" y2="92" stroke="var(--rule)" stroke-width="0.7"/>
+      <text x="0" y="116" class="lr-sans" font-size="12" font-weight="600" fill="var(--ink)">Cursor</text>
+      <text x="304" y="116" text-anchor="end" class="lr-mono" font-size="9" fill="var(--muted)">.cursor/skills/</text>
+      <line x1="0" y1="128" x2="304" y2="128" stroke="var(--rule)" stroke-width="0.7"/>
+      <text x="0" y="152" class="lr-sans" font-size="12" font-weight="600" fill="var(--ink)">Gemini CLI</text>
+      <text x="304" y="152" text-anchor="end" class="lr-mono" font-size="9" fill="var(--muted)">.gemini/skills/</text>
+      <line x1="0" y1="164" x2="304" y2="164" stroke="var(--rule)" stroke-width="0.7"/>
+      <text x="0" y="188" class="lr-sans" font-size="12" font-weight="600" fill="var(--ink)">OpenCode</text>
+      <text x="304" y="188" text-anchor="end" class="lr-mono" font-size="9" fill="var(--muted)">.opencode/skills/</text>
+      <line x1="0" y1="200" x2="304" y2="200" stroke="var(--rule)" stroke-width="0.7"/>
+      <text x="0" y="224" class="lr-sans" font-size="12" font-weight="600" fill="var(--ink)">GitHub Copilot</text>
+      <text x="304" y="224" text-anchor="end" class="lr-mono" font-size="9" fill="var(--muted)">.github/skills/</text>
+      <line x1="0" y1="236" x2="304" y2="236" stroke="var(--rule)" stroke-width="0.7"/>
+      <text x="0" y="260" class="lr-sans" font-size="12" font-weight="700" fill="var(--accent)">Senior FDE</text>
+      <text x="304" y="260" text-anchor="end" class="lr-mono" font-size="9" fill="var(--accent)">interop layer</text>
+      <line x1="0" y1="272" x2="304" y2="272" stroke="var(--accent)" stroke-opacity="0.45" stroke-width="0.9"/>
+    </g>
+  </g>
+
+  <line x1="34" y1="382" x2="1166" y2="382" stroke="var(--rule)" stroke-width="1"/>
+  <text x="34" y="399" class="lr-mono" font-size="8.6" fill="var(--muted)">CLI OUTPUT: tutorials/household-energy/outputs/</text>
+  <text x="1166" y="399" text-anchor="end" class="lr-mono" font-size="8.6" fill="var(--muted)">APACHE-2.0</text>
+</svg>

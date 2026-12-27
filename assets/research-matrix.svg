@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="rm-title rm-desc">
+  <title id="rm-title">Analytical Governance Quadrant Matrix</title>
+  <desc id="rm-desc">Two-by-two scatter plotting all eight Senior Data skills by determinism and decision actionability, with verify highlighted in the high-high quadrant.</desc>
+  <defs>
+    <style>
+      :root {
+        --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+        --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+        --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+        --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+        --accent: #3B82F6; --accent-hi: #93C5FD; --accent-soft: rgba(59,130,246,0.12);
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+          --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+          --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+          --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+          --accent: #1D4ED8; --accent-hi: #3B82F6; --accent-soft: rgba(29,78,216,0.09);
+        }
+      }
+      .rm-sans { font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .rm-mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .rm-dot { opacity: 0; transform-box: fill-box; transform-origin: center; animation: rmPop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .rm-d1 { animation-delay: 0s; }
+      .rm-d2 { animation-delay: 0.2s; }
+      .rm-d3 { animation-delay: 0.4s; }
+      .rm-beacon { transform-box: fill-box; transform-origin: center; animation: rmBeacon 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      @keyframes rmPop {
+        0% { opacity: 0; transform: scale(0.75); }
+        18%, 78% { opacity: 1; transform: scale(1); }
+        94%, 100% { opacity: 0; transform: scale(0.85); }
+      }
+      @keyframes rmBeacon {
+        0%, 100% { transform: scale(1); opacity: 0.5; }
+        50% { transform: scale(1.38); opacity: 0.08; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .rm-dot, .rm-beacon {
+          animation: none !important;
+          stroke-dashoffset: 0 !important;
+          transform: none !important;
+          opacity: 1 !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <text x="28" y="40" class="rm-sans" font-size="22" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">02 · GOVERNANCE MATRIX</text>
+  <text x="1172" y="38" text-anchor="end" class="rm-mono" font-size="9.6" fill="var(--muted)">8 SKILLS · DETERMINISM VS. ACTION</text>
+  <line x1="28" y1="54" x2="1172" y2="54" stroke="var(--rule)" stroke-width="1"/>
+
+  <!-- 2x2 Quadrant Box (x=78..682, y=76..278) -->
+  <rect x="78" y="76" width="604" height="202" rx="4" fill="none" stroke="var(--rule)" stroke-width="1"/>
+  <rect x="380" y="76" width="302" height="101" fill="var(--accent-soft)"/>
+  <line x1="380" y1="76" x2="380" y2="278" stroke="var(--rule)" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="78" y1="177" x2="682" y2="177" stroke="var(--rule)" stroke-width="1" stroke-dasharray="3 3"/>
+
+  <text x="92" y="94" class="rm-mono" font-size="8" fill="var(--muted)">HIGH DETERMINISM · LOW ACTION</text>
+  <text x="668" y="94" text-anchor="end" class="rm-mono" font-size="8" font-weight="700" fill="var(--accent)">HIGH DETERMINISM · HIGH ACTION (5/8)</text>
+  <text x="92" y="266" class="rm-mono" font-size="8" fill="var(--muted)">EXPLORATORY</text>
+  <text x="668" y="266" text-anchor="end" class="rm-mono" font-size="8" fill="var(--muted)">COORDINATED &amp; CITED</text>
+
+  <!-- Axis labels -->
+  <text x="380" y="298" text-anchor="middle" class="rm-mono" font-size="8.8" fill="var(--muted)">DECISION ACTIONABILITY (LOW -&gt; HIGH)</text>
+  <text x="36" y="177" text-anchor="middle" transform="rotate(-90 36 177)" class="rm-mono" font-size="8.8" fill="var(--muted)">DETERMINISM</text>
+
+  <!-- Skill Dots -->
+  <g>
+    <!-- High/High cluster -->
+    <circle class="rm-beacon" cx="558" cy="118" r="20" fill="var(--accent)" fill-opacity="0.22"/>
+    <g class="rm-dot rm-d3">
+      <circle cx="558" cy="118" r="10" fill="var(--accent)" stroke="var(--node-bg)" stroke-width="2"/>
+      <text x="574" y="121.5" class="rm-mono" font-size="9.5" font-weight="700" fill="var(--accent)">verify (gate)</text>
+    </g>
+    <g class="rm-dot rm-d1">
+      <circle cx="436" cy="106" r="7" fill="var(--g1)"/>
+      <text x="448" y="109.5" class="rm-mono" font-size="9" fill="var(--ink)">ingest</text>
+    </g>
+    <g class="rm-dot rm-d1">
+      <circle cx="496" cy="142" r="7" fill="var(--g1)"/>
+      <text x="508" y="145.5" class="rm-mono" font-size="9" fill="var(--ink)">test</text>
+    </g>
+    <g class="rm-dot rm-d2">
+      <circle cx="608" cy="158" r="7" fill="var(--g2)"/>
+      <text x="620" y="161.5" class="rm-mono" font-size="9" fill="var(--ink-2)">model</text>
+    </g>
+    <g class="rm-dot rm-d2">
+      <circle cx="418" cy="152" r="7" fill="var(--g2)"/>
+      <text x="430" y="155.5" class="rm-mono" font-size="9" fill="var(--ink-2)">profile</text>
+    </g>
+    <!-- Supporting quadrants -->
+    <g class="rm-dot rm-d2">
+      <circle cx="290" cy="156" r="6.5" fill="var(--g3)"/>
+      <text x="302" y="159.5" class="rm-mono" font-size="9" fill="var(--muted)">explore</text>
+    </g>
+    <g class="rm-dot rm-d3">
+      <circle cx="520" cy="216" r="7" fill="var(--g2)"/>
+      <text x="532" y="219.5" class="rm-mono" font-size="9" fill="var(--ink-2)">explain</text>
+    </g>
+    <g class="rm-dot rm-d3">
+      <circle cx="424" cy="238" r="6.5" fill="var(--g3)"/>
+      <text x="436" y="241.5" class="rm-mono" font-size="9" fill="var(--muted)">using-senior-data</text>
+    </g>
+  </g>
+
+  <!-- Right Takeaway Ledger (x=722..1172) -->
+  <g transform="translate(722, 82)">
+    <text x="0" y="12" class="rm-mono" font-size="9.2" font-weight="700" letter-spacing="0.1em" fill="var(--ink)">KEY TAKEAWAYS</text>
+    <line x1="0" y1="22" x2="450" y2="22" stroke="var(--rule)" stroke-width="1"/>
+
+    <text x="0" y="48" class="rm-sans" font-size="13" font-weight="700" fill="var(--accent)">5/8 skills run in code</text>
+    <text x="0" y="66" class="rm-sans" font-size="11.5" fill="var(--ink-2)">Deterministic checks, not LLM prose.</text>
+    <line x1="0" y1="84" x2="450" y2="84" stroke="var(--rule)" stroke-width="0.8"/>
+
+    <text x="0" y="110" class="rm-sans" font-size="13" font-weight="700" fill="var(--ink)">verify blocks early claims</text>
+    <text x="0" y="128" class="rm-sans" font-size="11.5" fill="var(--ink-2)">Every assumption holds an explicit state.</text>
+    <line x1="0" y1="146" x2="450" y2="146" stroke="var(--rule)" stroke-width="0.8"/>
+
+    <text x="0" y="172" class="rm-sans" font-size="13" font-weight="700" fill="var(--ink)">explain cites verified cells only</text>
+    <text x="0" y="190" class="rm-sans" font-size="11.5" fill="var(--ink-2)">Prose stays locked to check outputs.</text>
+  </g>
+</svg>

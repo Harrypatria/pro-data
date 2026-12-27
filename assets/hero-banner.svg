@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="hb-title hb-desc">
+  <title id="hb-title">Senior Data Hero Banner</title>
+  <desc id="hb-desc">Senior Data masthead with concise metrics and a 7-node bidirectional arc Sankey from ingest to verify.</desc>
+  <defs>
+    <style>
+      :root {
+        --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+        --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+        --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+        --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+        --accent: #3B82F6; --accent-hi: #93C5FD; --accent-soft: rgba(59,130,246,0.12);
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+          --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+          --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+          --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+          --accent: #1D4ED8; --accent-hi: #3B82F6; --accent-soft: rgba(29,78,216,0.09);
+        }
+      }
+      .hb-sans { font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .hb-mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .hb-pulse { transform-box: fill-box; transform-origin: center; animation: hbPulse 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .hb-arc { stroke-dasharray: 100; stroke-dashoffset: 100; animation: hbDraw 13s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .hb-a1 { animation-delay: 0s; }
+      .hb-a2 { animation-delay: 0.22s; }
+      .hb-a3 { animation-delay: 0.44s; }
+      .hb-a4 { animation-delay: 0.66s; }
+      .hb-crown { stroke-dasharray: 16 84; stroke-dashoffset: 100; animation: hbCrown 9.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .hb-fade { opacity: 0; animation: hbFade 13s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .hb-f2 { animation-delay: 0.3s; }
+      .hb-f3 { animation-delay: 0.6s; }
+      @keyframes hbPulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.45; transform: scale(1.35); } }
+      @keyframes hbDraw { 0% { stroke-dashoffset: 100; opacity: 0.15; } 20%, 78% { stroke-dashoffset: 0; opacity: 1; } 94%, 100% { stroke-dashoffset: 100; opacity: 0.15; } }
+      @keyframes hbCrown { 0% { stroke-dashoffset: 116; opacity: 0; } 14% { opacity: 1; } 72% { stroke-dashoffset: 0; opacity: 1; } 92%, 100% { stroke-dashoffset: -16; opacity: 0; } }
+      @keyframes hbFade { 0% { opacity: 0; transform: translateY(3px); } 14%, 78% { opacity: 1; transform: translateY(0); } 94%, 100% { opacity: 0; transform: translateY(2px); } }
+      @media (prefers-reduced-motion: reduce) {
+        .hb-pulse, .hb-arc, .hb-crown, .hb-fade {
+          animation: none !important;
+          stroke-dashoffset: 0 !important;
+          transform: none !important;
+          opacity: 1 !important;
+        }
+        .hb-crown { opacity: 0.9 !important; stroke-dasharray: none !important; }
+      }
+    </style>
+    <filter id="hb-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="hb-crown-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="var(--g3)"/>
+      <stop offset="52%" stop-color="var(--accent)"/>
+      <stop offset="100%" stop-color="var(--accent-hi)"/>
+    </linearGradient>
+  </defs>
+
+  <g>
+    <circle class="hb-pulse" cx="31" cy="42" r="3.5" fill="var(--accent)"/>
+    <text x="44" y="45.5" class="hb-mono" font-size="10.2" font-weight="600" letter-spacing="0.12em" fill="var(--muted)">RUST-FIRST · 8 SKILLS · 6 HARNESSES · APACHE-2.0</text>
+    <a href="https://github.com/Harrypatria/senior-data" target="_blank">
+      <text x="748" y="45.5" text-anchor="end" class="hb-mono" font-size="10.2" font-weight="600" fill="var(--accent)">GITHUB.COM/HARRYPATRIA/SENIOR-DATA ↗</text>
+    </a>
+    <line x1="26" y1="58" x2="748" y2="58" stroke="var(--rule)" stroke-width="1"/>
+
+    <text x="26" y="120" class="hb-sans" font-size="54" font-weight="800" letter-spacing="-0.035em" fill="var(--ink)">Senior Data</text>
+    <text x="26" y="152" class="hb-sans" font-size="18" font-weight="600" letter-spacing="-0.015em" fill="var(--ink-2)">From raw data to defensible decisions.</text>
+    <text x="26" y="176" class="hb-mono" font-size="10" fill="var(--muted)">Deterministic validation · SHA-256 provenance · Reversible plans</text>
+
+    <g transform="translate(26, 198)">
+      <rect x="0" y="0" width="212" height="36" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.3"/>
+      <text x="106" y="22" text-anchor="middle" class="hb-mono" font-size="11.2" font-weight="600" fill="var(--accent)">npx senior-data install</text>
+    </g>
+    <a href="https://github.com/Harrypatria/senior-data" target="_blank">
+      <g transform="translate(250, 198)">
+        <rect x="0" y="0" width="166" height="36" rx="6" fill="none" stroke="var(--rule)" stroke-width="1.1"/>
+        <text x="83" y="22" text-anchor="middle" class="hb-sans" font-size="12" font-weight="600" fill="var(--ink-2)">View Repository ↗</text>
+      </g>
+    </a>
+
+    <line x1="26" y1="252" x2="748" y2="252" stroke="var(--rule)" stroke-width="1"/>
+    <g class="hb-fade">
+      <text x="26" y="284" class="hb-sans" font-size="28" font-weight="800" fill="var(--accent)">8</text>
+      <text x="26" y="301" class="hb-mono" font-size="9.2" fill="var(--muted)">Agent Skills</text>
+
+      <line x1="206" y1="260" x2="206" y2="304" stroke="var(--rule)" stroke-width="1"/>
+      <text x="224" y="284" class="hb-sans" font-size="28" font-weight="800" fill="var(--ink)">6</text>
+      <text x="224" y="301" class="hb-mono" font-size="9.2" fill="var(--muted)">Harnesses</text>
+
+      <line x1="386" y1="260" x2="386" y2="304" stroke="var(--rule)" stroke-width="1"/>
+      <text x="404" y="284" class="hb-sans" font-size="28" font-weight="800" fill="var(--ink)">8</text>
+      <text x="404" y="301" class="hb-mono" font-size="9.2" fill="var(--muted)">Principles</text>
+
+      <line x1="566" y1="260" x2="566" y2="304" stroke="var(--rule)" stroke-width="1"/>
+      <text x="584" y="284" class="hb-sans" font-size="28" font-weight="800" fill="var(--ink)">P0-P2</text>
+      <text x="584" y="301" class="hb-mono" font-size="9.2" fill="var(--muted)">Unified Scaffold</text>
+    </g>
+  </g>
+
+  <!-- Right Bidirectional Circular Arc Sankey (x=812..1160, CY=158) -->
+  <g>
+    <path d="M 818 158 A 168 134 0 0 1 1154 158" fill="none" stroke="var(--track)" stroke-width="2.5"/>
+    <path pathLength="100" class="hb-arc hb-a4" d="M 818 158 A 168 134 0 0 1 1154 158" fill="none" stroke="url(#hb-crown-grad)" stroke-width="2.4"/>
+    <path pathLength="100" class="hb-crown" d="M 818 158 A 168 134 0 0 1 1154 158" fill="none" stroke="var(--accent-hi)" stroke-width="3.2" stroke-linecap="round" filter="url(#hb-glow)"/>
+
+    <!-- Upper sweeping ribbons -->
+    <path pathLength="100" class="hb-arc hb-a1" d="M 818 158 A 28 28 0 0 1 874 158" fill="none" stroke="var(--accent)" stroke-width="3"/>
+    <path pathLength="100" class="hb-arc hb-a1" d="M 874 158 A 28 28 0 0 1 930 158" fill="none" stroke="var(--g2)" stroke-width="3.5"/>
+    <path pathLength="100" class="hb-arc hb-a2" d="M 930 158 A 28 28 0 0 1 986 158" fill="none" stroke="var(--g2)" stroke-width="3.5"/>
+    <path pathLength="100" class="hb-arc hb-a2" d="M 986 158 A 28 28 0 0 1 1042 158" fill="none" stroke="var(--g2)" stroke-width="3"/>
+    <path pathLength="100" class="hb-arc hb-a3" d="M 1042 158 A 28 28 0 0 1 1098 158" fill="none" stroke="var(--g2)" stroke-width="2.8"/>
+    <path pathLength="100" class="hb-arc hb-a4" d="M 1098 158 A 28 28 0 0 1 1154 158" fill="none" stroke="var(--accent)" stroke-width="3.2"/>
+
+    <path pathLength="100" class="hb-arc hb-a2" d="M 818 158 A 56 50 0 0 1 930 158" fill="none" stroke="var(--accent)" stroke-opacity="0.6" stroke-width="2.8"/>
+    <path pathLength="100" class="hb-arc hb-a2" d="M 874 158 A 84 68 0 0 1 1042 158" fill="none" stroke="var(--g3)" stroke-opacity="0.7" stroke-width="2.4"/>
+    <path pathLength="100" class="hb-arc hb-a3" d="M 818 158 A 112 90 0 0 1 1042 158" fill="none" stroke="var(--accent)" stroke-opacity="0.45" stroke-width="2"/>
+    <path pathLength="100" class="hb-arc hb-a3" d="M 930 158 A 84 68 0 0 1 1098 158" fill="none" stroke="var(--g3)" stroke-opacity="0.6" stroke-width="2"/>
+    <path pathLength="100" class="hb-arc hb-a4" d="M 986 158 A 84 68 0 0 1 1154 158" fill="none" stroke="var(--accent)" stroke-opacity="0.65" stroke-width="2.2"/>
+    <path pathLength="100" class="hb-arc hb-a4" d="M 874 158 A 140 108 0 0 1 1154 158" fill="none" stroke="var(--g4)" stroke-opacity="0.6" stroke-width="1.4"/>
+
+    <!-- Lower return arcs -->
+    <path pathLength="100" class="hb-arc hb-a2" d="M 986 158 A 56 48 0 0 0 874 158" fill="none" stroke="var(--g3)" stroke-opacity="0.65" stroke-width="2.2"/>
+    <path pathLength="100" class="hb-arc hb-a3" d="M 1042 158 A 84 66 0 0 0 874 158" fill="none" stroke="var(--g2)" stroke-opacity="0.45" stroke-width="3.2"/>
+    <path pathLength="100" class="hb-arc hb-a3" d="M 1154 158 A 84 68 0 0 0 986 158" fill="none" stroke="var(--accent)" stroke-opacity="0.45" stroke-width="2.2"/>
+    <path pathLength="100" class="hb-arc hb-a4" d="M 1154 158 A 140 104 0 0 0 874 158" fill="none" stroke="var(--g3)" stroke-opacity="0.55" stroke-width="1.6"/>
+    <path pathLength="100" class="hb-arc hb-a4" d="M 1154 158 A 168 124 0 0 0 818 158" fill="none" stroke="var(--accent)" stroke-opacity="0.42" stroke-width="1.4" stroke-dasharray="3 3"/>
+
+    <!-- 7 Nodes drawn last to tuck arcs cleanly behind -->
+    <g class="hb-fade hb-f2">
+      <circle cx="818" cy="158" r="22" fill="var(--node-bg)" stroke="var(--accent)" stroke-width="2.2"/>
+      <text x="818" y="156" text-anchor="middle" class="hb-sans" font-size="9.2" font-weight="800" fill="var(--accent)">Verify</text>
+      <text x="818" y="167" text-anchor="middle" class="hb-mono" font-size="6.8" fill="var(--muted)">GATE</text>
+
+      <circle cx="874" cy="158" r="21" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.6"/>
+      <text x="874" y="156" text-anchor="middle" class="hb-sans" font-size="8.6" font-weight="700" fill="var(--ink)">Ingest</text>
+      <text x="874" y="167" text-anchor="middle" class="hb-mono" font-size="6.6" fill="var(--muted)">SHA256</text>
+
+      <circle cx="930" cy="158" r="21" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.6"/>
+      <text x="930" y="156" text-anchor="middle" class="hb-sans" font-size="8.6" font-weight="700" fill="var(--ink)">Profile</text>
+      <text x="930" y="167" text-anchor="middle" class="hb-mono" font-size="6.6" fill="var(--muted)">KEYS</text>
+
+      <circle cx="986" cy="158" r="21" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.6"/>
+      <text x="986" y="156" text-anchor="middle" class="hb-sans" font-size="8.6" font-weight="700" fill="var(--ink)">Explore</text>
+      <text x="986" y="167" text-anchor="middle" class="hb-mono" font-size="6.6" fill="var(--muted)">FLAGS</text>
+
+      <circle cx="1042" cy="158" r="21" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.6"/>
+      <text x="1042" y="156" text-anchor="middle" class="hb-sans" font-size="8.6" font-weight="700" fill="var(--ink)">Test</text>
+      <text x="1042" y="167" text-anchor="middle" class="hb-mono" font-size="6.6" fill="var(--muted)">IQR</text>
+
+      <circle cx="1098" cy="158" r="21" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.6"/>
+      <text x="1098" y="156" text-anchor="middle" class="hb-sans" font-size="8.6" font-weight="700" fill="var(--ink)">Model</text>
+      <text x="1098" y="167" text-anchor="middle" class="hb-mono" font-size="6.6" fill="var(--muted)">PLAN</text>
+
+      <circle cx="1154" cy="158" r="21" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.6"/>
+      <text x="1154" y="156" text-anchor="middle" class="hb-sans" font-size="8.6" font-weight="700" fill="var(--ink)">Explain</text>
+      <text x="1154" y="167" text-anchor="middle" class="hb-mono" font-size="6.6" fill="var(--muted)">CITED</text>
+    </g>
+
+    <text x="986" y="302" text-anchor="middle" class="hb-mono" font-size="8.2" letter-spacing="0.08em" fill="var(--muted)">ARC SANKEY · 8 SKILLS · 6 HARNESSES · SHA-256 TO VERIFY</text>
+  </g>
+</svg>

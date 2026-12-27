@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="rt-title rt-desc">
+  <title id="rt-title">P0 to P2 Capability and Quality Cadence</title>
+  <desc id="rt-desc">Eighteen vertical bars spanning P0 core workflows, P1 context and delivery, P2 learning and benchmark, and Rust CI quality gates with P0 verify highlighted.</desc>
+  <defs>
+    <style>
+      :root {
+        --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+        --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+        --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+        --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+        --accent: #3B82F6; --accent-hi: #93C5FD; --accent-soft: rgba(59,130,246,0.12);
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+          --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+          --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+          --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+          --accent: #1D4ED8; --accent-hi: #3B82F6; --accent-soft: rgba(29,78,216,0.09);
+        }
+      }
+      .rt-sans { font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .rt-mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .rt-bar { transform-box: fill-box; transform-origin: bottom; animation: rtRise 11s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .rt-b1 { animation-delay: 0s; }
+      .rt-b2 { animation-delay: 0.14s; }
+      .rt-b3 { animation-delay: 0.28s; }
+      .rt-b4 { animation-delay: 0.42s; }
+      @keyframes rtRise {
+        0% { transform: scaleY(0.1); opacity: 0.35; }
+        20% { transform: scaleY(1); opacity: 1; }
+        78% { transform: scaleY(1); opacity: 1; }
+        94% { transform: scaleY(0.1); opacity: 0.35; }
+        100% { transform: scaleY(0.1); opacity: 0.35; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .rt-bar {
+          animation: none !important;
+          stroke-dashoffset: 0 !important;
+          transform: none !important;
+          opacity: 1 !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <text x="28" y="40" class="rt-sans" font-size="22" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">01 · CAPABILITY CADENCE</text>
+  <text x="1172" y="38" text-anchor="end" class="rt-mono" font-size="9.6" fill="var(--muted)">18 UNITS · P0-P2 + RUST CI</text>
+  <line x1="28" y1="54" x2="1172" y2="54" stroke="var(--rule)" stroke-width="1"/>
+
+  <!-- Highlight peak/core gate window -->
+  <rect x="278" y="72" width="128" height="150" rx="4" fill="var(--accent-soft)" stroke="var(--accent)" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="342" y="88" text-anchor="middle" class="rt-mono" font-size="8" font-weight="700" fill="var(--accent)">CORE GATE</text>
+
+  <!-- Baseline y=222; 18 bars spaced step=62 from x=46 -->
+  <line x1="28" y1="222" x2="1172" y2="222" stroke="var(--rule)" stroke-width="1"/>
+
+  <g>
+    <!-- P0 (6) -->
+    <rect class="rt-bar rt-b1" x="48" y="138" width="38" height="84" rx="2" fill="var(--g1)"/>
+    <rect class="rt-bar rt-b1" x="110" y="128" width="38" height="94" rx="2" fill="var(--g1)"/>
+    <rect class="rt-bar rt-b1" x="172" y="146" width="38" height="76" rx="2" fill="var(--g2)"/>
+    <rect class="rt-bar rt-b1" x="234" y="132" width="38" height="90" rx="2" fill="var(--g2)"/>
+    <rect class="rt-bar rt-b2" x="296" y="102" width="38" height="120" rx="2" fill="var(--accent)" fill-opacity="0.95"/>
+    <rect class="rt-bar rt-b2" x="358" y="112" width="38" height="110" rx="2" fill="var(--accent)" fill-opacity="0.78"/>
+    <!-- P1 (4) -->
+    <rect class="rt-bar rt-b2" x="420" y="148" width="38" height="74" rx="2" fill="var(--g2)"/>
+    <rect class="rt-bar rt-b2" x="482" y="140" width="38" height="82" rx="2" fill="var(--g2)"/>
+    <rect class="rt-bar rt-b3" x="544" y="152" width="38" height="70" rx="2" fill="var(--g3)"/>
+    <rect class="rt-bar rt-b3" x="606" y="144" width="38" height="78" rx="2" fill="var(--g3)"/>
+    <!-- P2 (3) -->
+    <rect class="rt-bar rt-b3" x="668" y="164" width="38" height="58" rx="2" fill="var(--g3)"/>
+    <rect class="rt-bar rt-b3" x="730" y="154" width="38" height="68" rx="2" fill="var(--g3)"/>
+    <rect class="rt-bar rt-b3" x="792" y="134" width="38" height="88" rx="2" fill="var(--g2)"/>
+    <!-- Rust CI (5) -->
+    <rect class="rt-bar rt-b4" x="854" y="148" width="38" height="74" rx="2" fill="var(--g4)"/>
+    <rect class="rt-bar rt-b4" x="916" y="138" width="38" height="84" rx="2" fill="var(--g4)"/>
+    <rect class="rt-bar rt-b4" x="978" y="122" width="38" height="100" rx="2" fill="var(--accent)" fill-opacity="0.68"/>
+    <rect class="rt-bar rt-b4" x="1040" y="152" width="38" height="70" rx="2" fill="var(--g4)"/>
+    <rect class="rt-bar rt-b4" x="1102" y="134" width="38" height="88" rx="2" fill="var(--g2)"/>
+  </g>
+
+  <g class="rt-mono" font-size="8.2" text-anchor="middle" fill="var(--muted)">
+    <text x="67" y="238">Frame</text>
+    <text x="129" y="238">Method</text>
+    <text x="191" y="238">Repair</text>
+    <text x="253" y="238">Review</text>
+    <text x="315" y="238" font-weight="700" fill="var(--accent)">Valid.</text>
+    <text x="377" y="238" font-weight="700" fill="var(--accent)">Evid.</text>
+    <text x="439" y="238">Guide</text>
+    <text x="501" y="238">Ctx</text>
+    <text x="563" y="238">Decide</text>
+    <text x="625" y="238">Deliver</text>
+    <text x="687" y="238">Coach</text>
+    <text x="749" y="238">Source</text>
+    <text x="811" y="238">Bench</text>
+    <text x="873" y="238">fmt</text>
+    <text x="935" y="238">clippy</text>
+    <text x="997" y="238">test</text>
+    <text x="1059" y="238">doc</text>
+    <text x="1121" y="238">build</text>
+  </g>
+
+  <g class="rt-mono" font-size="8.2" fill="var(--g3)">
+    <line x1="48" y1="252" x2="396" y2="252" stroke="var(--accent)" stroke-width="1.5"/>
+    <text x="48" y="266" fill="var(--accent)">P0 CORE &amp; VALIDATION</text>
+    <line x1="420" y1="252" x2="644" y2="252" stroke="var(--g2)" stroke-width="1.5"/>
+    <text x="420" y="266">P1 CONTEXT &amp; DELIVERY</text>
+    <line x1="668" y1="252" x2="830" y2="252" stroke="var(--g3)" stroke-width="1.5"/>
+    <text x="668" y="266">P2 BENCHMARK</text>
+    <line x1="854" y1="252" x2="1140" y2="252" stroke="var(--g4)" stroke-width="1.5"/>
+    <text x="854" y="266">RUST CI WORKSPACE CHECKS</text>
+  </g>
+</svg>

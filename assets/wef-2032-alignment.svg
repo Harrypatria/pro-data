@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 426" width="1200" height="426" role="img" aria-labelledby="wf-title wf-desc">
+  <title id="wf-title">Senior Data Evidence and Principle Alignment</title>
+  <desc id="wf-desc">Overview evidence map combining the 8-skill household meter trace timeline spine with 6 product-principle assurance distribution bars.</desc>
+  <defs>
+    <style>
+      :root {
+        --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+        --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+        --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+        --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+        --accent: #3B82F6; --accent-hi: #93C5FD; --accent-soft: rgba(59,130,246,0.12);
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+          --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+          --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+          --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+          --accent: #1D4ED8; --accent-hi: #3B82F6; --accent-soft: rgba(29,78,216,0.09);
+        }
+      }
+      .wf-sans { font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .wf-mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .wf-bar { transform-box: fill-box; transform-origin: left center; animation: wfGrow 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .wf-d1 { animation-delay: 0s; }
+      .wf-d2 { animation-delay: 0.12s; }
+      .wf-d3 { animation-delay: 0.24s; }
+      .wf-d4 { animation-delay: 0.36s; }
+      .wf-d5 { animation-delay: 0.48s; }
+      .wf-d6 { animation-delay: 0.60s; }
+      .wf-spine { stroke-dasharray: 100; stroke-dashoffset: 100; animation: wfLine 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      @keyframes wfGrow {
+        0% { transform: scaleX(0.1); opacity: 0.4; }
+        20% { transform: scaleX(1); opacity: 1; }
+        78% { transform: scaleX(1); opacity: 1; }
+        94% { transform: scaleX(0.1); opacity: 0.4; }
+        100% { transform: scaleX(0.1); opacity: 0.4; }
+      }
+      @keyframes wfLine {
+        0% { stroke-dashoffset: 100; }
+        22%, 78% { stroke-dashoffset: 0; }
+        94%, 100% { stroke-dashoffset: 100; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .wf-bar, .wf-spine {
+          animation: none !important;
+          stroke-dashoffset: 0 !important;
+          transform: none !important;
+          opacity: 1 !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <text x="28" y="42" class="wf-sans" font-size="25" font-weight="800" letter-spacing="-0.03em" fill="var(--ink)">EVIDENCE MAP</text>
+  <text x="1172" y="40" text-anchor="end" class="wf-mono" font-size="10" font-weight="500" fill="var(--muted)">8 PRINCIPLES · 8 SKILLS</text>
+  <line x1="28" y1="56" x2="1172" y2="56" stroke="var(--rule)" stroke-width="1"/>
+
+  <!-- Top: 8-Skill Evidence Spine -->
+  <text x="28" y="84" class="wf-mono" font-size="9" font-weight="600" letter-spacing="0.1em" fill="var(--muted)">01 METER.CSV TRACE</text>
+  <line pathLength="100" class="wf-spine" x1="66" y1="120" x2="1134" y2="120" stroke="var(--g3)" stroke-width="1.5"/>
+
+  <g>
+    <circle cx="66" cy="120" r="8" fill="var(--node-bg)" stroke="var(--g1)" stroke-width="1.6"/>
+    <text x="66" y="103" text-anchor="middle" class="wf-mono" font-size="8.6" font-weight="700" fill="var(--ink)">router</text>
+    <text x="66" y="142" text-anchor="middle" class="wf-mono" font-size="7.8" fill="var(--muted)">order locked</text>
+
+    <circle cx="218" cy="120" r="8" fill="var(--node-bg)" stroke="var(--g1)" stroke-width="1.6"/>
+    <text x="218" y="103" text-anchor="middle" class="wf-mono" font-size="8.6" font-weight="700" fill="var(--ink)">ingest</text>
+    <text x="218" y="142" text-anchor="middle" class="wf-mono" font-size="7.8" fill="var(--muted)">SHA-256</text>
+
+    <circle cx="371" cy="120" r="8" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.6"/>
+    <text x="371" y="103" text-anchor="middle" class="wf-mono" font-size="8.6" font-weight="700" fill="var(--ink)">profile</text>
+    <text x="371" y="142" text-anchor="middle" class="wf-mono" font-size="7.8" fill="var(--muted)">dup=1 null=1</text>
+
+    <circle cx="523" cy="120" r="8" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.6"/>
+    <text x="523" y="103" text-anchor="middle" class="wf-mono" font-size="8.6" font-weight="700" fill="var(--ink)">explore</text>
+    <text x="523" y="142" text-anchor="middle" class="wf-mono" font-size="7.8" fill="var(--muted)">9999.9 flag</text>
+
+    <circle cx="676" cy="120" r="8" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.6"/>
+    <text x="676" y="103" text-anchor="middle" class="wf-mono" font-size="8.6" font-weight="700" fill="var(--ink)">test</text>
+    <text x="676" y="142" text-anchor="middle" class="wf-mono" font-size="7.8" fill="var(--muted)">warning n=9</text>
+
+    <circle cx="828" cy="120" r="8" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.6"/>
+    <text x="828" y="103" text-anchor="middle" class="wf-mono" font-size="8.6" font-weight="700" fill="var(--ink)">model</text>
+    <text x="828" y="142" text-anchor="middle" class="wf-mono" font-size="7.8" fill="var(--muted)">proposed</text>
+
+    <circle cx="981" cy="120" r="8" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.6"/>
+    <text x="981" y="103" text-anchor="middle" class="wf-mono" font-size="8.6" font-weight="700" fill="var(--ink)">explain</text>
+    <text x="981" y="142" text-anchor="middle" class="wf-mono" font-size="7.8" fill="var(--muted)">cited only</text>
+
+    <circle cx="1134" cy="120" r="10" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/>
+    <text x="1134" y="103" text-anchor="middle" class="wf-mono" font-size="8.6" font-weight="700" fill="var(--accent)">verify</text>
+    <text x="1134" y="142" text-anchor="middle" class="wf-mono" font-size="7.8" font-weight="600" fill="var(--accent)">blocked</text>
+  </g>
+
+  <line x1="28" y1="164" x2="1172" y2="164" stroke="var(--rule)" stroke-width="1"/>
+
+  <!-- Bottom: 6-Dimension Assurance Distribution Bars -->
+  <text x="28" y="190" class="wf-mono" font-size="9" font-weight="600" letter-spacing="0.1em" fill="var(--muted)">02 ASSURANCE DIMENSIONS</text>
+
+  <g transform="translate(28, 208)">
+    <!-- Label x=0..250, Bar track x=264..1040 (width 776), Metric x=1056..1144 -->
+    <text x="0" y="18" class="wf-sans" font-size="13" font-weight="700" fill="var(--ink)">Source Provenance (SHA-256)</text>
+    <rect x="264" y="7" width="776" height="14" rx="2" fill="var(--track)"/>
+    <rect class="wf-bar wf-d1" x="264" y="7" width="776" height="14" rx="2" fill="var(--accent)" fill-opacity="0.95"/>
+    <text x="1144" y="18" text-anchor="end" class="wf-mono" font-size="10" font-weight="700" fill="var(--accent)">enforced</text>
+
+    <text x="0" y="50" class="wf-sans" font-size="13" font-weight="600" fill="var(--ink-2)">Data Hygiene &amp; Keys</text>
+    <rect x="264" y="39" width="776" height="14" rx="2" fill="var(--track)"/>
+    <rect class="wf-bar wf-d2" x="264" y="39" width="679" height="14" rx="2" fill="var(--accent)" fill-opacity="0.78"/>
+    <text x="1144" y="50" text-anchor="end" class="wf-mono" font-size="10" fill="var(--ink-2)">dup + null</text>
+
+    <text x="0" y="82" class="wf-sans" font-size="13" font-weight="600" fill="var(--ink-2)">Outlier &amp; Sentinel Guard</text>
+    <rect x="264" y="71" width="776" height="14" rx="2" fill="var(--track)"/>
+    <rect class="wf-bar wf-d3" x="264" y="71" width="640" height="14" rx="2" fill="var(--accent)" fill-opacity="0.68"/>
+    <text x="1144" y="82" text-anchor="end" class="wf-mono" font-size="10" fill="var(--ink-2)">IQR + 9999.9</text>
+
+    <text x="0" y="114" class="wf-sans" font-size="13" font-weight="600" fill="var(--ink-2)">Explicit Assumptions</text>
+    <rect x="264" y="103" width="776" height="14" rx="2" fill="var(--track)"/>
+    <rect class="wf-bar wf-d4" x="264" y="103" width="582" height="14" rx="2" fill="var(--g1)"/>
+    <text x="1144" y="114" text-anchor="end" class="wf-mono" font-size="10" fill="var(--muted)">stamped</text>
+
+    <text x="0" y="146" class="wf-sans" font-size="13" font-weight="600" fill="var(--ink-2)">Human Approval Gate</text>
+    <rect x="264" y="135" width="776" height="14" rx="2" fill="var(--track)"/>
+    <rect class="wf-bar wf-d5" x="264" y="135" width="720" height="14" rx="2" fill="var(--accent)" fill-opacity="0.86"/>
+    <text x="1144" y="146" text-anchor="end" class="wf-mono" font-size="10" font-weight="600" fill="var(--accent)">required</text>
+
+    <text x="0" y="178" class="wf-sans" font-size="13" font-weight="600" fill="var(--ink-2)">Reversible Artifacts</text>
+    <rect x="264" y="167" width="776" height="14" rx="2" fill="var(--track)"/>
+    <rect class="wf-bar wf-d6" x="264" y="167" width="543" height="14" rx="2" fill="var(--g2)"/>
+    <text x="1144" y="178" text-anchor="end" class="wf-mono" font-size="10" fill="var(--muted)">scaffolded</text>
+  </g>
+
+  <line x1="28" y1="396" x2="1172" y2="396" stroke="var(--rule)" stroke-width="1"/>
+  <text x="28" y="414" class="wf-mono" font-size="9" fill="var(--muted)">STATUS: SCAFFOLD (P0-P2)</text>
+  <text x="1172" y="414" text-anchor="end" class="wf-mono" font-size="9" fill="var(--muted)">APACHE-2.0</text>
+</svg>
