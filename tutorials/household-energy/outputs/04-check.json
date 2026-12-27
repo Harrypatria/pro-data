@@ -1,0 +1,56 @@
+{
+  "checks": [
+    {
+      "assumptions": [
+        "Minimum of 8 finite numeric values required",
+        "Non-numeric cells and blanks are excluded"
+      ],
+      "check": "sample_size",
+      "column": "reading_kwh",
+      "detail": "9 finite value(s)",
+      "statistic": 9.0,
+      "status": "passed"
+    },
+    {
+      "assumptions": [
+        "Finite numeric values only; blanks excluded",
+        "Sample standard deviation uses Bessel correction (n-1)"
+      ],
+      "check": "descriptive",
+      "column": "reading_kwh",
+      "detail": "n=9, mean=1254.522222, sd=3280.315675, min=67.2, max=9999.9",
+      "statistic": 1254.5222222222224,
+      "status": "passed"
+    },
+    {
+      "assumptions": [
+        "Tukey 1.5*IQR rule; sensitive to skew",
+        "Reports count, does not label points as errors"
+      ],
+      "check": "outliers_iqr",
+      "column": "reading_kwh",
+      "detail": "q1=131.500000, q3=215.400000, iqr=83.900000, lower=5.650000, upper=341.250000, outliers=1",
+      "statistic": 1.0,
+      "status": "warning"
+    }
+  ],
+  "overall_status": "warning",
+  "source": {
+    "bytes": 350,
+    "captured_at": "2026-12-27T17:41:23.013830Z",
+    "column_count": 4,
+    "delimiter": ",",
+    "encoding": "utf-8",
+    "has_header": true,
+    "headers": [
+      "meter_id",
+      "reading_kwh",
+      "read_at",
+      "tariff"
+    ],
+    "path": "\\\\?\\C:\\Users\\harpa\\Documents\\Skills\\pro-data\\tutorials\\household-energy\\data\\meter.csv",
+    "row_count": 10,
+    "sha256": "7b8f5f9aaa6c6a835c95be1d2a3a3cab3044bdabebdf09fc22996f2bb939721b",
+    "source_id": "e43240fa-6dd4-48a5-99df-a4a397cda176"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "approval_required": true,
+  "note": "Source is never mutated. Each suggestion is a preview; apply only after user approval.",
+  "profile": {
+    "candidate_id_columns": [],
+    "columns": 4,
+    "columns_profile": [
+      {
+        "distinct": 9,
+        "index": 0,
+        "inferred_type": "string",
+        "is_candidate_id": false,
+        "missing": 0,
+        "name": "meter_id",
+        "numeric": null,
+        "type_anomalies": 0
+      },
+      {
+        "distinct": 8,
+        "index": 1,
+        "inferred_type": "float",
+        "is_candidate_id": false,
+        "missing": 1,
+        "name": "reading_kwh",
+        "numeric": {
+          "count": 9,
+          "max": 9999.9,
+          "mean": 1254.5222222222224,
+          "min": 67.2
+        },
+        "type_anomalies": 0
+      },
+      {
+        "distinct": 1,
+        "index": 2,
+        "inferred_type": "date",
+        "is_candidate_id": false,
+        "missing": 0,
+        "name": "read_at",
+        "numeric": null,
+        "type_anomalies": 0
+      },
+      {
+        "distinct": 2,
+        "index": 3,
+        "inferred_type": "string",
+        "is_candidate_id": false,
+        "missing": 0,
+        "name": "tariff",
+        "numeric": null,
+        "type_anomalies": 0
+      }
+    ],
+    "duplicate_rows": 1,
+    "rows": 10
+  },
+  "repair_suggestions": [
+    {
+      "after_preview": "rows=9",
+      "before_preview": "rows=10",
+      "column": null,
+      "kind": "drop_duplicate_rows",
+      "rationale": "1 duplicate row(s) detected; removing them yields distinct observations",
+      "requires_approval": true
+    },
+    {
+      "after_preview": "missing=0 (strategy requires explicit choice)",
+      "before_preview": "missing=1",
+      "column": "reading_kwh",
+      "kind": "fill_missing",
+      "rationale": "1 missing value(s) in 'reading_kwh' (9/10 present); choose fill, drop, or impute with documented assumption",
+      "requires_approval": true
+    }
+  ],
+  "source": {
+    "bytes": 350,
+    "captured_at": "2026-12-27T17:41:22.524597800Z",
+    "column_count": 4,
+    "delimiter": ",",
+    "encoding": "utf-8",
+    "has_header": true,
+    "headers": [
+      "meter_id",
+      "reading_kwh",
+      "read_at",
+      "tariff"
+    ],
+    "path": "\\\\?\\C:\\Users\\harpa\\Documents\\Skills\\pro-data\\tutorials\\household-energy\\data\\meter.csv",
+    "row_count": 10,
+    "sha256": "7b8f5f9aaa6c6a835c95be1d2a3a3cab3044bdabebdf09fc22996f2bb939721b",
+    "source_id": "94104eee-f4b6-4567-85de-69caf933e0eb"
+  }
+}

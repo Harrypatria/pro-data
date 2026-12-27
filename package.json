@@ -1,0 +1,56 @@
+{
+  "name": "pro-data",
+  "version": "0.1.0",
+  "description": "pro-data: evidence-led analytical Agent Skills (ingest, profile, explore, test, model, explain, verify) with a deterministic Rust-backed CSV workflow. Installer copies the skills into any Claude Code / Codex / Cursor / Gemini / OpenCode / Copilot host.",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli",
+    "opencode",
+    "copilot",
+    "data-analysis",
+    "csv",
+    "rust",
+    "evidence-led"
+  ],
+  "homepage": "https://github.com/Harrypatria/pro-data",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Harrypatria/pro-data.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Harrypatria/pro-data/issues"
+  },
+  "author": "Harry Patria <hpatria85@gmail.com> (https://github.com/Harrypatria)",
+  "contributors": [
+    "Harry Patria <harry.patria1@gmail.com>",
+    "Claude Opus 4.7 <noreply@anthropic.com>"
+  ],
+  "license": "Apache-2.0",
+  "type": "module",
+  "bin": {
+    "pro-data": "cli/index.mjs"
+  },
+  "scripts": {
+    "install-skills": "node cli/index.mjs install"
+  },
+  "files": [
+    "cli/",
+    "skills/",
+    "schemas/",
+    "pro-data-manifest.json",
+    "README.md",
+    "LICENSE",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

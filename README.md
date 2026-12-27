@@ -25,6 +25,33 @@ pro-data is a Rust-first, learning-oriented data and research agent scaffold for
 
 All three phases are represented in the repository simultaneously. The implementation is a starter scaffold: connectors, model execution, external evidence retrieval, authentication, and production-grade persistence require environment-specific completion.
 
+## Install
+
+```bash
+npx pro-data install              # mirrors skills/ into all six host dirs
+npx pro-data install --host claude --target .
+npx pro-data install --dry-run
+```
+
+Installer source: [`cli/index.mjs`](cli/index.mjs). It copies only the eight `skills/` directories into the host adapter paths (`.claude/skills/`, `.codex/skills/`, `.cursor/skills/`, `.gemini/skills/`, `.opencode/skills/`, `.github/skills/`). It does not install the Rust CLI; build that with `cargo build -p pro-data-cli` from a repo clone.
+
+## Without vs. with pro-data — at a glance
+
+Every row below links to a short, concrete before/after on the same four-column household meter CSV ([`tutorials/household-energy/data/meter.csv`](tutorials/household-energy/data/meter.csv)). Each "with" artifact is actual CLI output captured in [`tutorials/household-energy/outputs/`](tutorials/household-energy/outputs/), not a mock-up.
+
+| Skill | Without | With (significant difference) |
+|---|---|---|
+| [pro-data-ingest](tutorials/without-vs-with/pro-data-ingest.md) | "I loaded meter.csv. 10 rows." | Canonical path, UTF-8 check, byte count, SHA-256, immutable `source_id`; 50 MiB default size guard rejects oversized files before any model sees them. |
+| [pro-data-profile](tutorials/without-vs-with/pro-data-profile.md) | "Looks good — numbers and dates." | `duplicate_rows: 1`, `missing: 1` on `reading_kwh`, `candidate_id_columns: []` (M-001 duplicate rejects `meter_id` as a key), `max: 9999.9` surfaced not hidden. |
+| [pro-data-explore](tutorials/without-vs-with/pro-data-explore.md) | "M-006 uses 9999.9 kWh — big consumer." | Refuses the claim because the profile flagged 9999.9 as a candidate sentinel; the sentence a reviewer would have caught never leaves the pipeline. |
+| [pro-data-test](tutorials/without-vs-with/pro-data-test.md) | "Average is 1254.5 kWh." | Battery output with `overall_status: "warning"`: `sample_size` Passed (n=9), `descriptive` Warning (sd 3280 >> mean 1254), `outliers_iqr` Warning (1 point outside 5.65–341.25). Assumptions are stamped on every outcome. |
+| [pro-data-model](tutorials/without-vs-with/pro-data-model.md) | "Ran a regression. p=0.03. Economy7 uses more." | `AnalysisPlan` with explicit `method_rationale`, `success_criteria`, `assumptions_to_confirm` (including the 9999.9 sentinel), `limitations`, `approval_required: true`, `status: "proposed"`. Nothing runs until the sentinel question is answered. |
+| [pro-data-explain](tutorials/without-vs-with/pro-data-explain.md) | "Economy7 households use more — move standard-tariff households over." | A paragraph tied only to profile cells and check outcomes; refuses to make a tariff claim while the check is warning and the sentinel assumption is unconfirmed. |
+| [pro-data-verify](tutorials/without-vs-with/pro-data-verify.md) | "Ready to send?" → "Yes." | Verification record enumerates every `success_criterion` + `assumption_to_confirm`, labels each `passed` / `warning` / `blocked` / `not_run`, and returns overall `blocked` here. The vibes-based "yes" would have shipped a wrong recommendation. |
+| [using-pro-data](tutorials/without-vs-with/using-pro-data.md) | Model picks whichever skill it feels like. | Entry contract routes through the correct subset of the seven skills in order, skips irrelevant ones with a one-line reason, and composes a single typed workflow record. |
+
+Full end-to-end tutorial (one command per step, with real JSON output): [`tutorials/household-energy/README.md`](tutorials/household-energy/README.md).
+
 ## Repository map
 
 - `skills/`: seven core skill instructions.

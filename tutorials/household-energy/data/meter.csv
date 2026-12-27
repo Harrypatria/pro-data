@@ -1,0 +1,11 @@
+meter_id,reading_kwh,read_at,tariff
+M-001,142.3,2026-01-15,standard
+M-002,88.1,2026-01-15,standard
+M-003,,2026-01-15,standard
+M-004,215.4,2026-01-15,economy7
+M-005,310.0,2026-01-15,economy7
+M-001,142.3,2026-01-15,standard
+M-006,9999.9,2026-01-15,standard
+M-007,67.2,2026-01-15,economy7
+M-008,131.5,2026-01-15,standard
+M-009,194.0,2026-01-15,economy7

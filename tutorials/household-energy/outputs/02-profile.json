@@ -1,0 +1,73 @@
+{
+  "profile": {
+    "candidate_id_columns": [],
+    "columns": 4,
+    "columns_profile": [
+      {
+        "distinct": 9,
+        "index": 0,
+        "inferred_type": "string",
+        "is_candidate_id": false,
+        "missing": 0,
+        "name": "meter_id",
+        "numeric": null,
+        "type_anomalies": 0
+      },
+      {
+        "distinct": 8,
+        "index": 1,
+        "inferred_type": "float",
+        "is_candidate_id": false,
+        "missing": 1,
+        "name": "reading_kwh",
+        "numeric": {
+          "count": 9,
+          "max": 9999.9,
+          "mean": 1254.5222222222224,
+          "min": 67.2
+        },
+        "type_anomalies": 0
+      },
+      {
+        "distinct": 1,
+        "index": 2,
+        "inferred_type": "date",
+        "is_candidate_id": false,
+        "missing": 0,
+        "name": "read_at",
+        "numeric": null,
+        "type_anomalies": 0
+      },
+      {
+        "distinct": 2,
+        "index": 3,
+        "inferred_type": "string",
+        "is_candidate_id": false,
+        "missing": 0,
+        "name": "tariff",
+        "numeric": null,
+        "type_anomalies": 0
+      }
+    ],
+    "duplicate_rows": 1,
+    "rows": 10
+  },
+  "source": {
+    "bytes": 350,
+    "captured_at": "2026-12-27T17:41:11.936757800Z",
+    "column_count": 4,
+    "delimiter": ",",
+    "encoding": "utf-8",
+    "has_header": true,
+    "headers": [
+      "meter_id",
+      "reading_kwh",
+      "read_at",
+      "tariff"
+    ],
+    "path": "\\\\?\\C:\\Users\\harpa\\Documents\\Skills\\pro-data\\tutorials\\household-energy\\data\\meter.csv",
+    "row_count": 10,
+    "sha256": "7b8f5f9aaa6c6a835c95be1d2a3a3cab3044bdabebdf09fc22996f2bb939721b",
+    "source_id": "a6ea4e52-d097-48cc-ace0-ba463df020d6"
+  }
+}

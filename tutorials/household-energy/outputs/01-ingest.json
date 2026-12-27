@@ -1,0 +1,18 @@
+{
+  "source_id": "d8470f90-d8b7-4068-88a0-06068f83e00c",
+  "path": "\\\\?\\C:\\Users\\harpa\\Documents\\Skills\\pro-data\\tutorials\\household-energy\\data\\meter.csv",
+  "bytes": 350,
+  "row_count": 10,
+  "column_count": 4,
+  "delimiter": ",",
+  "encoding": "utf-8",
+  "has_header": true,
+  "sha256": "7b8f5f9aaa6c6a835c95be1d2a3a3cab3044bdabebdf09fc22996f2bb939721b",
+  "headers": [
+    "meter_id",
+    "reading_kwh",
+    "read_at",
+    "tariff"
+  ],
+  "captured_at": "2026-12-27T17:41:23.987553700Z"
+}
