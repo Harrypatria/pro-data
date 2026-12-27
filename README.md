@@ -61,6 +61,7 @@ Captured CLI output on [`meter.csv`](tutorials/household-energy/data/meter.csv) 
 | [`explain`](tutorials/without-vs-with/senior-data-explain.md) | "Move standard users." | Cites verified cells only; withholds tariff claim. |
 | [`verify`](tutorials/without-vs-with/senior-data-verify.md) | "Ready?" -&gt; "Yes." | Returns `blocked` until `9999.9` is confirmed. |
 | [`using-senior-data`](tutorials/without-vs-with/using-senior-data.md) | Ad-hoc tool pick. | Typed route in exact skill order. |
+| [`insights-ui`](integrations/ui-medic/README.md) | Rebuilt chart, lost CI. | Static shadcn page via ui-medic; refuses uncited cards. |
 
 ---
 
@@ -107,40 +108,36 @@ npx senior-data install --dry-run
 ---
 
 <details>
-  <summary><strong>Principles &amp; P0-P2 phases</strong></summary>
+  <summary><strong>Principles &amp; phases</strong></summary>
 
-1. Frame before picking a method.
-2. Keep source data immutable.
+1. Frame before method.
+2. Source data stays immutable.
 3. Code computes; LLMs explain.
-4. Link claims to evidence and provenance.
-5. Validation is a system gate.
+4. Every claim links to evidence.
+5. Validation is a gate.
 6. Teach while delivering.
 7. Local, read-only, least privilege.
-8. Backtrack with human approval.
+8. Backtrack with approval.
 
-- **P0:** Frame, Method, Repair, Review.
-- **P1:** Guide, Context, Decide, Deliver.
-- **P2:** Coach, Source, Benchmark.
+**P0:** Frame, Method, Repair, Review · **P1:** Guide, Context, Decide, Deliver · **P2:** Coach, Source, Benchmark.
 
 </details>
 
 <details>
-  <summary><strong>Repository &amp; Rust CI</strong></summary>
+  <summary><strong>Repo &amp; Rust CI</strong></summary>
 
-`skills/` · `agents/` · `crates/` · `schemas/` · `evidence/` · `evaluation/` · `pipelines/` · `tutorials/` · `learning/` · `docs/` · `ui/` · `examples/`
+`skills/` · `agents/` · `crates/` · `schemas/` · `evidence/` · `pipelines/` · `tutorials/` · `docs/` · `ui/`
 
 ```bash
 cargo fmt --all -- --check
 cargo clippy --workspace --all-targets -- -D warnings
 cargo test --workspace --all-targets
-cargo test --workspace --doc
-cargo build --workspace --all-targets
 ```
 
 </details>
 
 <details>
-  <summary><strong>Harnesses, Senior FDE &amp; license</strong></summary>
+  <summary><strong>Harnesses &amp; integrations</strong></summary>
 
 Hosts: Claude Code · Codex · Cursor · Gemini CLI · OpenCode · GitHub Copilot.
 
@@ -148,6 +145,8 @@ Hosts: Claude Code · Codex · Cursor · Gemini CLI · OpenCode · GitHub Copilo
 python3 scripts/install_agent_skills.py
 ```
 
-Senior FDE governs delivery; `senior-data` governs evidence (`integrations/senior-fde/README.md`). Licensed under **Apache-2.0**.
+[`integrations/senior-fde/`](integrations/senior-fde/README.md) couples delivery to evidence. [`integrations/ui-medic/`](integrations/ui-medic/README.md) ships verified findings as a static shadcn page.
+
+Licensed under **Apache-2.0**.
 
 </details>

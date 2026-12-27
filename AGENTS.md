@@ -1,4 +1,4 @@
-# pro-data — Agent Harness Instructions
+# senior-data: Agent Harness Instructions
 
 pro-data is an evidence-led analytical workflow. Use the portable skills in `skills/` and specialist agent contracts in `agents/`.
 
