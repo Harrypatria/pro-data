@@ -12,7 +12,10 @@
   "plugins": [
     {
       "name": "senior-data",
-      "source": ".",
+      "source": {
+        "source": "github",
+        "repo": "Harrypatria/senior-data"
+      },
       "description": "Portable analytical workflow skills for data ingestion, profiling, exploration, testing, modelling, explanation, verification, and an insights UI renderer. Includes a `using-senior-data` router skill.",
       "version": "0.2.0",
       "author": {

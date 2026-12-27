@@ -1,8 +1,22 @@
 {
   "name": "senior-data",
   "version": "0.2.0",
-  "description": "Portable analytical workflow skills for data ingestion, profiling, exploration, testing, modelling, explanation and verification.",
-  "skills": "./skills",
+  "description": "Evidence-led analytical Agent Skills: ingest, profile, explore, test, model, explain, verify, and an insights UI renderer, with a using-senior-data router and a deterministic Rust-backed CSV workflow.",
+  "author": {
+    "name": "Harry Patria",
+    "email": "harry.patria1@gmail.com",
+    "url": "https://github.com/Harrypatria"
+  },
+  "homepage": "https://github.com/Harrypatria/senior-data",
+  "repository": "https://github.com/Harrypatria/senior-data",
   "license": "Apache-2.0",
-  "keywords": ["data-analysis", "research", "statistics", "data-quality", "provenance", "crisp-dm"]
+  "keywords": [
+    "data-analysis",
+    "data-science",
+    "statistics",
+    "data-quality",
+    "provenance",
+    "crisp-dm",
+    "evidence-led-ai"
+  ]
 }
