@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 Please do **not** open a public GitHub issue for security problems. Email
-**hpatria85@gmail.com** with:
+**harry.patria1@gmail.com** (primary) or **hpatria85@gmail.com** with:
 
 - a description of the issue,
 - the affected component (skill, Rust crate, installer, CI workflow),
