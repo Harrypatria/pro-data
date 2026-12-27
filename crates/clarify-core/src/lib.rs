@@ -7,6 +7,7 @@ use uuid::Uuid;
 
 pub mod ingest;
 pub mod profile;
+pub mod repair;
 
 #[derive(Debug, Clone, Serialize, Deserialize, PartialEq, Eq)]
 #[serde(rename_all = "snake_case")]
@@ -57,6 +58,8 @@ pub struct AnalysisPlan {
     pub success_criteria: Vec<String>,
     pub proposed_steps: Vec<String>,
     pub assumptions_to_confirm: Vec<String>,
+    pub method_rationale: Option<String>,
+    pub limitations: Vec<String>,
     pub approval_required: bool,
     pub status: WorkflowStatus,
     pub created_at: DateTime<Utc>,
@@ -72,6 +75,8 @@ impl AnalysisPlan {
             success_criteria: Vec::new(),
             proposed_steps: Vec::new(),
             assumptions_to_confirm: Vec::new(),
+            method_rationale: None,
+            limitations: Vec::new(),
             approval_required: true,
             status: WorkflowStatus::Proposed,
             created_at: Utc::now(),

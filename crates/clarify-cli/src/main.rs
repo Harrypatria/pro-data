@@ -2,6 +2,7 @@ use clap::{Parser, Subcommand};
 use clarify_core::AnalysisPlan;
 use clarify_core::ingest::{CsvOptions, DEFAULT_MAX_BYTES, ingest_csv};
 use clarify_core::profile::profile_records;
+use clarify_core::repair::suggest_repairs;
 use clarify_validation::validate_required_text;
 use std::path::PathBuf;
 use uuid::Uuid;
@@ -19,7 +20,7 @@ struct Cli {
 
 #[derive(Subcommand)]
 enum Commands {
-    /// Draft an analysis plan skeleton (requires explicit approval downstream).
+    /// Draft an analysis plan (always requires explicit approval downstream).
     Plan {
         #[arg(long)]
         project_id: Option<Uuid>,
@@ -27,6 +28,18 @@ enum Commands {
         objective: String,
         #[arg(long)]
         question: String,
+        /// Method rationale: why the chosen approach fits the question.
+        #[arg(long)]
+        method: Option<String>,
+        /// Success criterion; repeat for multiple.
+        #[arg(long = "criterion")]
+        criteria: Vec<String>,
+        /// Assumption to confirm; repeat for multiple.
+        #[arg(long = "assumption")]
+        assumptions: Vec<String>,
+        /// Known limitation; repeat for multiple.
+        #[arg(long = "limitation")]
+        limitations: Vec<String>,
     },
     /// Run deterministic manifest checks on objective/question.
     Check {
@@ -37,6 +50,19 @@ enum Commands {
     },
     /// Ingest a CSV file and emit immutable source metadata as JSON.
     Ingest {
+        #[arg(long)]
+        path: PathBuf,
+        #[arg(long, default_value_t = ',')]
+        delimiter: char,
+        #[arg(long, default_value_t = true)]
+        has_header: bool,
+        #[arg(long, default_value = "utf-8")]
+        encoding: String,
+        #[arg(long, default_value_t = DEFAULT_MAX_BYTES)]
+        max_bytes: u64,
+    },
+    /// Profile a CSV and emit non-destructive repair suggestions with before/after previews.
+    Repairs {
         #[arg(long)]
         path: PathBuf,
         #[arg(long, default_value_t = ',')]
@@ -79,7 +105,25 @@ fn main() {
             project_id,
             objective,
             question,
+            method,
+            criteria,
+            assumptions,
+            limitations,
         } => {
+            let failures: Vec<String> = [
+                validate_required_text("objective", &objective),
+                validate_required_text("question", &question),
+            ]
+            .into_iter()
+            .filter_map(Result::err)
+            .collect();
+            if !failures.is_empty() {
+                eprintln!(
+                    "{}",
+                    serde_json::json!({"status": "blocked", "errors": failures})
+                );
+                std::process::exit(2);
+            }
             let project_id = project_id.unwrap_or_else(Uuid::new_v4);
             let mut plan = AnalysisPlan::new(project_id, objective, question);
             plan.proposed_steps = vec![
@@ -89,6 +133,10 @@ fn main() {
                 "Execute deterministic analysis".into(),
                 "Validate and explain findings".into(),
             ];
+            plan.method_rationale = method;
+            plan.success_criteria = criteria;
+            plan.assumptions_to_confirm = assumptions;
+            plan.limitations = limitations;
             println!(
                 "{}",
                 serde_json::to_string_pretty(&plan).expect("serialize plan")
@@ -128,6 +176,39 @@ fn main() {
                     "{}",
                     serde_json::to_string_pretty(&out.metadata).expect("serialize metadata")
                 ),
+                Err(e) => {
+                    eprintln!(
+                        "{}",
+                        serde_json::json!({"status":"blocked","error":e.to_string()})
+                    );
+                    std::process::exit(2);
+                }
+            }
+        }
+        Commands::Repairs {
+            path,
+            delimiter,
+            has_header,
+            encoding,
+            max_bytes,
+        } => {
+            let opts = build_opts(delimiter, has_header, encoding, max_bytes);
+            match ingest_csv(&path, &opts) {
+                Ok(out) => {
+                    let profile = profile_records(&out.metadata.headers, &out.records);
+                    let suggestions = suggest_repairs(&profile);
+                    let payload = serde_json::json!({
+                        "source": out.metadata,
+                        "profile": profile,
+                        "repair_suggestions": suggestions,
+                        "approval_required": true,
+                        "note": "Source is never mutated. Each suggestion is a preview; apply only after user approval.",
+                    });
+                    println!(
+                        "{}",
+                        serde_json::to_string_pretty(&payload).expect("serialize repairs")
+                    );
+                }
                 Err(e) => {
                     eprintln!(
                         "{}",
