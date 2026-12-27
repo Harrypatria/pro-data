@@ -1,6 +1,6 @@
 {
   "name": "senior-data",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Portable analytical workflow skills for data ingestion, profiling, exploration, testing, modelling, explanation and verification.",
   "skills": "./skills",
   "license": "Apache-2.0",

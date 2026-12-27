@@ -1,0 +1,37 @@
+{
+  "name": "senior-data",
+  "owner": {
+    "name": "Harry Patria",
+    "email": "harry.patria1@gmail.com",
+    "url": "https://github.com/Harrypatria"
+  },
+  "metadata": {
+    "description": "Evidence-led analytical Agent Skills: ingest, profile, explore, test, model, explain, verify — with a deterministic Rust-backed CSV workflow.",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "senior-data",
+      "source": ".",
+      "description": "Portable analytical workflow skills for data ingestion, profiling, exploration, testing, modelling, explanation, verification, and an insights UI renderer. Includes a `using-senior-data` router skill.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Harry Patria",
+        "email": "harry.patria1@gmail.com"
+      },
+      "homepage": "https://github.com/Harrypatria/senior-data",
+      "repository": "https://github.com/Harrypatria/senior-data",
+      "license": "Apache-2.0",
+      "keywords": [
+        "data-analysis",
+        "data-science",
+        "statistics",
+        "data-quality",
+        "provenance",
+        "crisp-dm",
+        "evidence-led-ai"
+      ],
+      "category": "data"
+    }
+  ]
+}
