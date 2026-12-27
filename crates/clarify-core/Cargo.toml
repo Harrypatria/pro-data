@@ -6,6 +6,10 @@ license.workspace = true
 
 [dependencies]
 serde.workspace = true
-serde_json.workspace = true
 chrono.workspace = true
 uuid.workspace = true
+csv.workspace = true
+clarify-provenance = { path = "../clarify-provenance" }
+
+[dev-dependencies]
+serde_json.workspace = true
